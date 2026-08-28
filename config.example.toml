@@ -1,0 +1,24 @@
+# Copy this server block into %USERPROFILE%\.codex\config.toml and replace
+# the example interpreter and workspace paths for your machine.
+
+[mcp_servers.pscad]
+type = 'stdio'
+command = 'C:/path/to/pscad-mcp/.venv/Scripts/python.exe'
+args = ['-m', 'pscad_mcp.main']
+startup_timeout_sec = 120
+tool_timeout_sec = 600
+
+[mcp_servers.pscad.env]
+PSCAD_MCP_BACKEND = 'legacy'
+PSCAD_MCP_VERSION = '4.6.2'
+PSCAD_MCP_X64 = 'true'
+PSCAD_MCP_LAUNCH_TIMEOUT = '30'
+PSCAD_MCP_LEGACY_MINIMIZE = 'false'
+PSCAD_MCP_LEGACY_EXISTING_POLICY = 'reject'
+PSCAD_MCP_WORKSPACE = 'C:/path/to/PSCAD-Workspace'
+PSCAD_MCP_ALLOW_UNSCOPED_PATHS = 'false'
+PSCAD_MCP_TOOL_PROFILE = 'full'
+PSCAD_MCP_LEARNING_ENABLED = 'true'
+PSCAD_MCP_LEARNING_RETENTION_DAYS = '90'
+PSCAD_MCP_LEARNING_MAX_EVENTS = '20000'
+PSCAD_MCP_LCC_ACCEPTANCE = '0'

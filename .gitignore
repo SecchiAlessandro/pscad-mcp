@@ -1,5 +1,6 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
+.venv-review/
 *.py[cod]
 *$py.class
 
@@ -64,3 +65,12 @@ venv.bak/
 *.swo
 .DS_Store
 
+# Local Git worktrees
+.worktrees/
+
+# Repository-local learning state
+.pscad-mcp/learning/
+
+# Locally generated PSCAD API documentation
+docs/raw/
+docs/md/

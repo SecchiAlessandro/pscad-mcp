@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "name": "cigre_lcc_monopole_v1",
+  "pscad_version": "4.6.2",
+  "companion_library": "library/cigre_lcc_v1.pslx",
+  "hashes": {
+    "PROVENANCE.md": "fd794020620f0fa3421cd11943c2db3d7885cccf04c4587540111d22356d0b4f",
+    "acceptance.json": "03ab38c32a5c0dd003621990d90203295079bb47688b37c395ad157a900118a4",
+    "blueprint.json": "e4c755f6b46e064d21086d4a1cbca703c538aacd4cbe3057a674c5f680c76699",
+    "catalog-pscad-4.6.2.json": "3e81cfeeb39b066c589aaf2bb258f859772128931f8150b00a58c663906022a9",
+    "golden.json": "a13a01870373f3a9c2a0599a2d2cc913b0746aca824e7d85aef42ec528225d7d",
+    "library/cigre_lcc_v1.pslx": "1330c2add269eb6bfcde7d8b446d6d31f5933da1f73809a2f6eff89c7c50cbdb"
+  }
+}

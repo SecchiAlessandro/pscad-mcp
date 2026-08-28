@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-08-28T16:08:37+08:00",
+  "policy": "A licensed PASS applies only to the named scope and commit. It must not be inherited by another builder, domain workflow, or later commit.",
+  "scopes": [
+    {
+      "scope": "legacy_core_462",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS_HISTORICAL",
+      "evidence": {
+        "report_path": null,
+        "sha256": null,
+        "commit": null
+      },
+      "note": "The managed PSCAD 4.6.2 Legacy core workflow was accepted historically, but no single durable machine-readable report is committed. Rerun scripts/run_legacy_acceptance.ps1 for a release claim."
+    },
+    {
+      "scope": "unified_topology_462",
+      "implementation_status": "INTEGRATION_BRANCH",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "rule_version": "generic+hvdc-v1",
+      "evidence": {
+        "report_path": "D:/PSCAD-Workspace/topology-acceptance/topology-acceptance-20260828-135805-5754967/topology-acceptance-report.json",
+        "sha256": "a6876641794af0a0f0dee43a7ffadbf26290401d180eca15c8cc8b940770203c",
+        "commit": "6ec6118f9fd0e979fb9a8a00202327dbf576e165",
+        "truth_manifest_path": "D:/PSCAD-Workspace/topology-truth-unified-candidate.json",
+        "truth_manifest_sha256": "56b8ebff5777bd66a1e26951e51547806e9e4987869b0e749693eb75447b42f0",
+        "truth_review_path": "D:/PSCAD-Workspace/topology-sources-unified-candidate/truth-review-unified-candidate.json",
+        "truth_review_sha256": "2c4c0c3839ee10c8bb431d9ee9e0cde6cbe70dcff178beab968103ec4115fa0d"
+      },
+      "note": "Licensed read-only unified topology acceptance passed for generic+hvdc-v1 on the named commit, including exact canonical HVDC/LCC diagnostic codes. This scope does not imply mutating HVDC workflows, fixed or parametric LCC builders, MMC, PSCAD 5.x, or later-commit acceptance."
+    },
+    {
+      "scope": "fixed_cigre_lcc",
+      "implementation_status": "MERGED",
+      "licensed_status": "INCOMPLETE_ANALYSIS",
+      "evidence": {
+        "report_path": "D:/PSCAD-Workspace/lcc-integrated-acceptance/lcc-acceptance-20260824-220227-235894/lcc-acceptance-report.json",
+        "sha256": "163ce64248f4f57dc6576f3bcf60938881845126c6e55babdec46960ced5dc50",
+        "commit": null
+      },
+      "attempt": {
+        "timestamp": "2026-08-24T22:02:27+08:00",
+        "failure_stage": "definition_inventory",
+        "failure_code": "LCC_DEFINITION_MISSING",
+        "missing_definition": "master:three_phase_source",
+        "template": "C:/Users/335/Desktop/moxing/HVDC_Bipolar_1000MW_500kV.pscx",
+        "build_evidence": false,
+        "output_evidence": false,
+        "project_hash": null,
+        "output_hash": null
+      },
+      "note": "The latest licensed attempt failed safely during definition inventory because the installed Master Library does not expose master:three_phase_source. No project write, build, or output evidence exists; this scope must not be reported as PASS."
+    },
+    {
+      "scope": "parametric_lcc",
+      "implementation_status": "INTEGRATION_BRANCH",
+      "licensed_status": "NOT_RUN_ON_INTEGRATED_COMMIT",
+      "evidence": {
+        "report_path": null,
+        "sha256": null,
+        "commit": "bea7b919970a1e323e2b7a14de55cc2f356f3545"
+      },
+      "note": "Real-template execution is integrated on codex/integrate-outstanding-work and has passed non-licensed regression only."
+    },
+    {
+      "scope": "hvdc_scenarios",
+      "implementation_status": "MERGED",
+      "licensed_status": "PARTIAL",
+      "evidence": {
+        "report_path": null,
+        "sha256": null,
+        "commit": null
+      },
+      "note": "Real compile and output evidence exists for reference projects, while strict timed control remains fail-closed without approved writable command bindings and complete selector evidence."
+    },
+    {
+      "scope": "mmc_stage_a",
+      "implementation_status": "NOT_INTEGRATED",
+      "licensed_status": "NOT_INTEGRATED",
+      "evidence": {
+        "report_path": null,
+        "sha256": null,
+        "commit": "8872a96f72c039ebca1925b8e6a6cfa8763e7d19"
+      },
+      "note": "MMC Stage A remains on codex/mmc-autonomous-builder and has no licensed acceptance claim."
+    },
+    {
+      "scope": "parametric_mmc",
+      "implementation_status": "INTEGRATION_BRANCH",
+      "licensed_status": "INCOMPLETE_ANALYSIS",
+      "evidence": {
+        "report_path": "D:/PSCAD-Workspace/mmc-parametric-acceptance/mmc-parametric-acceptance-20260828T080837223737Z/mmc-parametric-acceptance-report.json",
+        "sha256": "18975323c2b563d308a81d6e1743ef866bfb66d193be2de04cd4284917d5d4e5",
+        "commit": "aec74dd52f8f4e6d523aba652eff3eec1456198c"
+      },
+      "attempt": {
+        "timestamp": "2026-08-28T16:08:37+08:00",
+        "failure_stage": "scenario_preflight_and_avm_definition_inventory",
+        "failure_code": "HVDC_TIMED_CONTROL_UNAVAILABLE; LCC_DEFINITION_MISSING",
+        "blocking_dependency": "master:dc_bus",
+        "build_evidence": true,
+        "output_evidence": false,
+        "source_hashes_unchanged": true,
+        "preexisting_workspace_immutable": true,
+        "owned_process_cleaned": true
+      },
+      "note": "The opt-in PSCAD 4.6.2 Legacy matrix generated and verified public tline.exe line constants, staged and built the detailed-PWM candidate, then stopped safely because the Legacy backend does not expose strict EMTDC timed-control capability. The AVM child stopped during live definition inventory because installed master.pslx has no master:dc_bus. No licensed PASS is claimed."
+    },
+    {
+      "scope": "generic_blueprint_builder",
+      "implementation_status": "INTEGRATION_BRANCH",
+      "licensed_status": "NOT_RUN_ON_INTEGRATED_COMMIT",
+      "evidence": {
+        "report_path": null,
+        "sha256": null,
+        "commit": null
+      },
+      "note": "The generic Blueprint Builder has passed offline and service-contract regression only; the opt-in licensed PSCAD acceptance test has not been run for this scope."
+    }
+  ]
+}
