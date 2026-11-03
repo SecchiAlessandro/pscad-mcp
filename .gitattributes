@@ -1,0 +1,6 @@
+pscad_mcp/assets/mmc/** -text
+pscad_mcp/assets/corpora/*/*.json text eol=lf
+pscad_mcp/assets/corpora/*/graphs/*.json text eol=lf
+pscad_mcp/assets/corpora/*/records/*.jsonl text eol=lf
+pscad_mcp/assets/blueprints/*/*.json text eol=lf
+pscad_mcp/assets/lcc/cigre_lcc_monopole_v1/** text eol=lf

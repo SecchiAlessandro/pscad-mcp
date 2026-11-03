@@ -1,0 +1,1108 @@
+{
+  "schema_version": 1,
+  "name": "cigre_lcc_monopole_v1",
+  "pscad_version": "4.6.2",
+  "identity": "cigre_lcc_monopole_v1/catalog-pscad-4.6.2-physical-v2",
+  "master_binding_registry": "master-bindings-pscad-4.6.2.json",
+  "definitions": [
+    {
+      "scoped_name": "master:three_phase_source",
+      "ports": [
+        {
+          "name": "A",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "B",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            10
+          ]
+        },
+        {
+          "name": "C",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            20
+          ]
+        }
+      ],
+      "parameters": {
+        "Amplitude_kV": {
+          "type": "float",
+          "minimum": 0,
+          "maximum": 1000,
+          "unit": "kV"
+        },
+        "Frequency_Hz": {
+          "type": "float",
+          "minimum": 45,
+          "maximum": 65,
+          "unit": "Hz"
+        },
+        "Phase_deg": {
+          "type": "float",
+          "minimum": -360,
+          "maximum": 360,
+          "unit": "deg"
+        }
+      },
+      "bounding_box": [
+        -10,
+        -10,
+        10,
+        30
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:converter_transformer",
+      "ports": [
+        {
+          "name": "HV_A",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -30,
+            0
+          ]
+        },
+        {
+          "name": "HV_B",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -30,
+            10
+          ]
+        },
+        {
+          "name": "HV_C",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -30,
+            20
+          ]
+        },
+        {
+          "name": "LV_A",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            30,
+            0
+          ]
+        },
+        {
+          "name": "LV_B",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            30,
+            10
+          ]
+        },
+        {
+          "name": "LV_C",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            30,
+            20
+          ]
+        },
+        {
+          "name": "HV_N",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [-36, 72]
+        }
+      ],
+      "parameters": {
+        "Ratio": {
+          "type": "float",
+          "minimum": 0.1,
+          "maximum": 20
+        },
+        "Rating_MVA": {"type": "float", "minimum": 1.0, "unit": "MVA"},
+        "PhaseShift_deg": {
+          "type": "float",
+          "minimum": -180,
+          "maximum": 180,
+          "unit": "deg"
+        },
+        "Connection": {
+          "type": "enum",
+          "enum": [
+            "Y-Y",
+            "Y-delta"
+          ]
+        }
+      },
+      "bounding_box": [
+        -40,
+        -30,
+        40,
+        30
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:ac_filter_branch",
+      "ports": [
+        {
+          "name": "IN_A",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            -54
+          ]
+        },
+        {
+          "name": "IN_B",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            90
+          ]
+        },
+        {
+          "name": "IN_C",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            234
+          ]
+        },
+        {
+          "name": "OUT_A",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            -54
+          ]
+        },
+        {
+          "name": "OUT_B",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            90
+          ]
+        },
+        {
+          "name": "OUT_C",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            234
+          ]
+        }
+      ],
+      "parameters": {
+        "Branch_MVAR": {
+          "type": "float",
+          "minimum": 0,
+          "maximum": 1000,
+          "unit": "MVAr"
+        },
+        "Tuning_Hz": {
+          "type": "float",
+          "minimum": 40,
+          "maximum": 1000,
+          "unit": "Hz"
+        }
+      },
+      "bounding_box": [
+        -10,
+        -64,
+        64,
+        352
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:smoothing_reactor",
+      "ports": [
+        {
+          "name": "IN",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -15,
+            0
+          ]
+        },
+        {
+          "name": "OUT",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            15,
+            0
+          ]
+        }
+      ],
+      "parameters": {
+        "Inductance_mH": {
+          "type": "float",
+          "minimum": 0,
+          "maximum": 1000,
+          "unit": "mH"
+        }
+      },
+      "bounding_box": [
+        -20,
+        -10,
+        20,
+        10
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:dc_line_section",
+      "ports": [
+        {
+          "name": "IN",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -40,
+            0
+          ]
+        },
+        {
+          "name": "OUT",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            40,
+            0
+          ]
+        }
+      ],
+      "parameters": {
+        "Length_km": {
+          "type": "float",
+          "minimum": 0,
+          "maximum": 10000,
+          "unit": "km"
+        },
+        "Resistance_ohm": {
+          "type": "float",
+          "minimum": 0,
+          "maximum": 1000,
+          "unit": "ohm"
+        }
+      },
+      "bounding_box": [
+        -50,
+        -10,
+        50,
+        10
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:fault_resistor",
+      "ports": [
+        {
+          "name": "IN",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "OUT",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            36,
+            0
+          ]
+        }
+      ],
+      "parameters": {
+        "Resistance_ohm": {
+          "type": "float",
+          "minimum": 0,
+          "maximum": 1000,
+          "unit": "ohm"
+        }
+      },
+      "bounding_box": [
+        0,
+        -10,
+        36,
+        10
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json",
+        "fault_role": "phase-to-ground shunt impedance"
+      }
+    },
+    {
+      "scoped_name": "master:ac_meter",
+      "ports": [
+        {
+          "name": "A",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -15,
+            0
+          ]
+        },
+        {
+          "name": "B",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            15,
+            0
+          ]
+        }
+      ],
+      "parameters": {
+        "ActivePowerSignal": {"type": "string"},
+        "ReactivePowerSignal": {"type": "string"}
+      },
+      "bounding_box": [
+        -20,
+        -10,
+        20,
+        30
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:dc_meter",
+      "ports": [
+        {
+          "name": "IN",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -15,
+            0
+          ]
+        },
+        {
+          "name": "OUT",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            15,
+            0
+          ]
+        }
+      ],
+      "parameters": {
+        "CurrentSignal": {
+          "type": "string"
+        },
+        "VoltageSignal": {
+          "type": "string"
+        }
+      },
+      "bounding_box": [
+        -20,
+        -10,
+        20,
+        10
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:ground",
+      "ports": [
+        {
+          "name": "GND",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "parameters": {},
+      "bounding_box": [
+        -10,
+        -10,
+        10,
+        10
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:breaker1",
+      "ports": [
+        {"name": "A", "kind": "electrical", "dimension": 1, "offset": [36, 0]},
+        {"name": "B", "kind": "electrical", "dimension": 1, "offset": [-36, 0]}
+      ],
+      "parameters": {
+        "NAME": {"type": "string", "required": true}
+      },
+      "bounding_box": [-36, -20, 36, 20],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json",
+        "control_semantics": "NAME=1 closed, NAME=0 open"
+      }
+    },
+    {
+      "scoped_name": "master:tfault",
+      "ports": [
+        {"name": "Y", "kind": "data", "dimension": 1, "offset": [-36, 0]}
+      ],
+      "parameters": {
+        "FaultTime_s": {"type": "float", "minimum": 0, "unit": "s", "default": 0.8},
+        "FaultDuration_s": {"type": "float", "minimum": 0, "unit": "s", "default": 0.1}
+      },
+      "bounding_box": [-20, -20, 30, 20],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json",
+        "control_semantics": "EMTDC timed fault indicator"
+      }
+    },
+    {
+      "scoped_name": "master:fault_state_integer_to_real",
+      "ports": [
+        {"name": "IN", "kind": "data", "dimension": 1, "offset": [-36, 0]},
+        {"name": "OUT", "kind": "data", "dimension": 1, "offset": [0, 0]}
+      ],
+      "parameters": {},
+      "bounding_box": [-36, -20, 0, 20],
+      "metadata": {
+        "library": "master",
+        "master_definition": "unity",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json",
+        "input_type": "Integer",
+        "output_type": "Real",
+        "dimension": 1
+      }
+    },
+    {
+      "scoped_name": "master:fault_control_not",
+      "ports": [
+        {"name": "IN", "kind": "data", "dimension": 1, "offset": [0, 0]},
+        {"name": "OUT", "kind": "data", "dimension": 1, "offset": [36, 0]}
+      ],
+      "parameters": {},
+      "bounding_box": [-6, -18, 42, 18],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:dynamic_output_channel",
+      "ports": [
+        {"name": "INPUT", "kind": "data", "dimension": 1, "offset": [0, 0]}
+      ],
+      "parameters": {
+        "Group": {"type": "string", "default": "Fault"},
+        "Name": {"type": "string", "default": "LCC Fault Active"},
+        "Units": {"type": "string", "default": "state"}
+      },
+      "bounding_box": [-20, -20, 40, 20],
+      "metadata": {
+        "library": "master",
+        "master_definition": "pgb",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json",
+        "control_semantics": "predeclares the Fault/LCC Fault Active PSCAD output channel"
+      }
+    },
+    {
+      "scoped_name": "cigre_lcc_v1:LCC12PulseBridge",
+      "ports": [
+        {
+          "name": "ACY_A",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -63
+          ]
+        },
+        {
+          "name": "ACY_B",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -54
+          ]
+        },
+        {
+          "name": "ACY_C",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -45
+          ]
+        },
+        {
+          "name": "ACD_A",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -36
+          ]
+        },
+        {
+          "name": "ACD_B",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -27
+          ]
+        },
+        {
+          "name": "ACD_C",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -18
+          ]
+        },
+        {
+          "name": "DC_POS",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            72,
+            -9
+          ]
+        },
+        {
+          "name": "DC_NEG",
+          "kind": "electrical",
+          "dimension": 1,
+          "offset": [
+            72,
+            0
+          ]
+        },
+        {
+          "name": "AO_Y",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            9
+          ]
+        },
+        {
+          "name": "AO_D",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            18
+          ]
+        },
+        {
+          "name": "ENABLE",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            27
+          ]
+        },
+        {
+          "name": "AM_Y",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            36
+          ]
+        },
+        {
+          "name": "AM_D",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            45
+          ]
+        },
+        {
+          "name": "GM_Y",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            54
+          ]
+        },
+        {
+          "name": "GM_D",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            63
+          ]
+        },
+        {
+          "name": "REF_A", "kind": "electrical", "dimension": 1, "offset": [-108, -198]
+        },
+        {
+          "name": "REF_B", "kind": "electrical", "dimension": 1, "offset": [-108, -180]
+        },
+        {
+          "name": "REF_C", "kind": "electrical", "dimension": 1, "offset": [-108, -162]
+        },
+        {
+          "name": "P_AC", "kind": "data", "dimension": 1, "offset": [72, 108]
+        }
+      ],
+      "parameters": {
+        "UP": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "bounding_box": [
+        -90,
+        -80,
+        90,
+        80
+      ],
+      "metadata": {
+        "library": "cigre_lcc_v1",
+        "internal_contract": "two_live_audited_g6p200_fp0"
+      }
+    },
+    {
+      "scoped_name": "cigre_lcc_v1:RectifierControl",
+      "ports": [
+        {
+          "name": "VDC_MEAS",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -63
+          ]
+        },
+        {
+          "name": "IDC_MEAS",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -54
+          ]
+        },
+        {
+          "name": "IORDER",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -45
+          ]
+        },
+        {
+          "name": "ENABLE",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -36
+          ]
+        },
+        {
+          "name": "AO_Y",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -27
+          ]
+        },
+        {
+          "name": "AO_D",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -18
+          ]
+        },
+        {
+          "name": "ALPHA",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -9
+          ]
+        }
+      ],
+      "parameters": {},
+      "bounding_box": [
+        -90,
+        -80,
+        90,
+        80
+      ],
+      "metadata": {
+        "library": "cigre_lcc_v1",
+        "control_contract": "constant_current_pi_limited"
+      }
+    },
+    {
+      "scoped_name": "cigre_lcc_v1:InverterControl",
+      "ports": [
+        {
+          "name": "VDC_MEAS",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -63
+          ]
+        },
+        {
+          "name": "IDC_MEAS",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -54
+          ]
+        },
+        {
+          "name": "GM_Y",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -45
+          ]
+        },
+        {
+          "name": "GM_D",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -36
+          ]
+        },
+        {
+          "name": "GAMMA_ORDER",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -27
+          ]
+        },
+        {
+          "name": "ENABLE",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -18
+          ]
+        },
+        {
+          "name": "AO_Y",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -9
+          ]
+        },
+        {
+          "name": "AO_D",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            0
+          ]
+        },
+        {
+          "name": "GAMMA",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            9
+          ]
+        }
+      ],
+      "parameters": {},
+      "bounding_box": [
+        -90,
+        -80,
+        90,
+        80
+      ],
+      "metadata": {
+        "library": "cigre_lcc_v1",
+        "control_contract": "constant_extinction_angle_pi_limited"
+      }
+    },
+    {
+      "scoped_name": "cigre_lcc_v1:Initialization",
+      "ports": [
+        {
+          "name": "IORDER",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -63
+          ]
+        },
+        {
+          "name": "GAMMA_ORDER",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -54
+          ]
+        },
+        {
+          "name": "ENABLE_RECT",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -45
+          ]
+        },
+        {
+          "name": "ENABLE_INV",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -36
+          ]
+        }
+      ],
+      "parameters": {},
+      "bounding_box": [
+        -90,
+        -80,
+        90,
+        80
+      ],
+      "metadata": {
+        "library": "cigre_lcc_v1",
+        "initialization_contract": "fixed_enabled_no_fault"
+      }
+    },
+    {
+      "scoped_name": "master:main_signal_import",
+      "ports": [
+        {
+          "name": "OUT",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ],
+      "parameters": {
+        "Name": {
+          "type": "string"
+        }
+      },
+      "bounding_box": [
+        -45,
+        -20,
+        45,
+        20
+      ],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "master:signal_import",
+      "ports": [
+        {
+          "name": "OUT",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [36, 0]
+        }
+      ],
+      "parameters": {
+        "Name": {"type": "string"}
+      },
+      "bounding_box": [-36, -20, 36, 20],
+      "metadata": {
+        "library": "master",
+        "characterized_for": "4.6.2",
+        "binding_registry": "master-bindings-pscad-4.6.2.json"
+      }
+    },
+    {
+      "scoped_name": "cigre_lcc_v1:SignalInterface",
+      "ports": [
+        {
+          "name": "VDC_RECT_RAW",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -63
+          ]
+        },
+        {
+          "name": "VDC_INV_RAW",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -54
+          ]
+        },
+        {
+          "name": "IDC_RAW",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            -72,
+            -45
+          ]
+        },
+        {
+          "name": "VDC_RECT",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -36
+          ]
+        },
+        {
+          "name": "VDC_INV",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -27
+          ]
+        },
+        {
+          "name": "IDC",
+          "kind": "data",
+          "dimension": 1,
+          "offset": [
+            72,
+            -18
+          ]
+        },
+        {"name": "AM_Y", "kind": "data", "dimension": 1, "offset": [-108, -144]},
+        {"name": "AM_D", "kind": "data", "dimension": 1, "offset": [-108, -126]},
+        {"name": "GM_Y", "kind": "data", "dimension": 1, "offset": [-108, -108]},
+        {"name": "GM_D", "kind": "data", "dimension": 1, "offset": [-108, -90]},
+        {"name": "P_RECT_A", "kind": "data", "dimension": 1, "offset": [-108, 0]},
+        {"name": "P_RECT_B", "kind": "data", "dimension": 1, "offset": [-108, 18]},
+        {"name": "P_RECT_C", "kind": "data", "dimension": 1, "offset": [-108, 36]},
+        {"name": "P_INV_A", "kind": "data", "dimension": 1, "offset": [-108, 54]},
+        {"name": "P_INV_B", "kind": "data", "dimension": 1, "offset": [-90, 72]},
+        {"name": "P_INV_C", "kind": "data", "dimension": 1, "offset": [-108, 90]},
+        {"name": "ALPHA_RECT", "kind": "data", "dimension": 1, "offset": [72, 0]},
+        {"name": "MU_RECT", "kind": "data", "dimension": 1, "offset": [72, 18]},
+        {"name": "P_RECT", "kind": "data", "dimension": 1, "offset": [72, 36]},
+        {"name": "P_INV", "kind": "data", "dimension": 1, "offset": [72, 54]}
+      ],
+      "parameters": {},
+      "bounding_box": [
+        -90,
+        -80,
+        90,
+        80
+      ],
+      "metadata": {
+        "library": "cigre_lcc_v1",
+        "signal_contract": "unique_named_imports"
+      }
+    }
+  ]
+}

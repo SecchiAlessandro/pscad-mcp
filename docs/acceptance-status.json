@@ -1,0 +1,1980 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-10-15T14:56:50.611623+08:00",
+  "policy": "Evidence belongs only to its named scope, exact request and tested commit. INTEGRATION_BRANCH records are not merged/deployed. PASS is never inherited by another builder, rating or later commit; offline integrity checks do not establish physical acceptance.",
+  "scopes": [
+    {
+      "scope": "legacy_core_462",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "evidence": {
+        "report_path": "D:\\PA\\o13legacy-report.json",
+        "sha256": "89a489b66fdfe6d0cd9bab0f7c7951d5a0e49044731af634fee52ee029b668b0",
+        "commit": "4a6d25344dc19e515bdbc2a188f2d606ed845ca3"
+      },
+      "note": "All 15 real Legacy core and reliability tests passed in 92.370 s on the isolated branch; runner-owned processes exited. The JSON closure record indexes the complete unmodified run log and source-hash baseline.",
+      "historical_attempts": [
+        {
+          "licensed_status": "PASS_HISTORICAL",
+          "evidence": {
+            "report_path": null,
+            "sha256": null,
+            "commit": null
+          },
+          "note": "The managed PSCAD 4.6.2 Legacy core workflow was accepted historically, but no single durable machine-readable report is committed. Rerun scripts/run_legacy_acceptance.ps1 for a release claim."
+        },
+        {
+          "licensed_status": "FAIL",
+          "evidence": {
+            "report_path": "D:/PSCAD-Workspace/acceptance/completion-20260926/legacy-123458.json",
+            "sha256": "1f78eeb64c8539275f3638c1765858668c834794f7baa031c5bf93ba3509fb8e",
+            "commit": "9cfe1d41dd2113cb4e72e3a285b1da00397a2b6b"
+          },
+          "note": "Preserved attempt: unnamed PSOUT root, paused stop/resume behavior, workspace setup and stale response-text assertion; superseded by the current 15-case PASS."
+        },
+        {
+          "licensed_status": "PASS",
+          "evidence": {
+            "report_path": "D:/PSCAD-Workspace/acceptance/completion-20260926/legacy-130327.json",
+            "sha256": "c3869dfa192319f03a4f842e6029c48cef26e44543874bb98ed60a9413b40d5e",
+            "commit": "d7805e77045407a3f7f9ce8999e7d13a4cd34a7c"
+          },
+          "note": "All 15 licensed Legacy core/reliability cases passed at d7805e7. Sources retain their hashes and all owned instances exited. Vendor-disabled layer membership remains an explicitly tested capability limitation."
+        }
+      ],
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/exit_code",
+          "equals": 0
+        },
+        {
+          "pointer": "/sources_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/remaining_owned_processes",
+          "equals": []
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\o13legacy1.log",
+          "sha256": "5757d0baef62ef9873c03168d489eb89365b4bcd5766e6c002a58407f6c8f3e9"
+        },
+        {
+          "path": "D:\\PA\\o13b1\\report.json",
+          "sha256": "085188dfdba6c8d83131ea99337ba23b28cef348b1eaf4bc8c0fcdd622a9922c"
+        }
+      ],
+      "implementation_source_branch": "codex/acceptance-oct09",
+      "historical_implementation_source_branch": "codex/complete-acceptance",
+      "historical_implementation_integrated_snapshot": "76a0442"
+    },
+    {
+      "scope": "unified_topology_462",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "rule_version": "generic+hvdc-v1",
+      "evidence": {
+        "report_path": "D:/PSCAD-Workspace/topology-acceptance/topology-acceptance-20260828-135805-5754967/topology-acceptance-report.json",
+        "sha256": "a6876641794af0a0f0dee43a7ffadbf26290401d180eca15c8cc8b940770203c",
+        "commit": "6ec6118f9fd0e979fb9a8a00202327dbf576e165",
+        "truth_manifest_path": "D:/PSCAD-Workspace/topology-truth-unified-candidate.json",
+        "truth_manifest_sha256": "56b8ebff5777bd66a1e26951e51547806e9e4987869b0e749693eb75447b42f0",
+        "truth_review_path": "D:/PSCAD-Workspace/topology-sources-unified-candidate/truth-review-unified-candidate.json",
+        "truth_review_sha256": "2c4c0c3839ee10c8bb431d9ee9e0cde6cbe70dcff178beab968103ec4115fa0d"
+      },
+      "note": "Licensed read-only unified topology acceptance passed for generic+hvdc-v1 on the named commit, including exact canonical HVDC/LCC diagnostic codes. This scope does not imply mutating HVDC workflows, fixed or parametric LCC builders, MMC, PSCAD 5.x, or later-commit acceptance.",
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/rule_version",
+          "equals": "generic+hvdc-v1"
+        }
+      ]
+    },
+    {
+      "scope": "fixed_cigre_lcc",
+      "implementation_status": "MERGED",
+      "licensed_status": "INCOMPLETE_ANALYSIS",
+      "evidence": {
+        "report_path": "D:/PA/l26fixed/run-20260926-115423-402/fixed-lcc-dynamic-report.json",
+        "sha256": "1f3da7f5245e06130b8f49200414487dd69dbd1afd4a21fbc2407ef44a17404b",
+        "commit": "85f9d84a974e6afae97ee74f4d510882d3cc743d"
+      },
+      "note": "Historical WP1B/WP1C engineering remains PASS at its recorded revision. An official CIGRE reference independently ran at 1ec73c0, but stock source/transformer/smoothing parameters and required channels do not match the target. No approved compatible golden or final model acceptance exists.",
+      "historical_attempts": [
+        {
+          "evidence": {
+            "report_path": "D:/PSCAD-Workspace/lcc-integrated-acceptance/lcc-acceptance-20260824-220227-235894/lcc-acceptance-report.json",
+            "sha256": "163ce64248f4f57dc6576f3bcf60938881845126c6e55babdec46960ced5dc50",
+            "commit": null
+          },
+          "attempt": {
+            "timestamp": "2026-08-24T22:02:27+08:00",
+            "failure_stage": "definition_inventory",
+            "failure_code": "LCC_DEFINITION_MISSING",
+            "missing_definition": "master:three_phase_source",
+            "template": "C:/Users/335/Desktop/moxing/HVDC_Bipolar_1000MW_500kV.pscx",
+            "build_evidence": false,
+            "output_evidence": false,
+            "project_hash": null,
+            "output_hash": null
+          },
+          "note": "The latest licensed attempt failed safely during definition inventory because the installed Master Library does not expose master:three_phase_source. No project write, build, or output evidence exists; this scope must not be reported as PASS."
+        },
+        {
+          "licensed_status": "INCOMPLETE_ANALYSIS",
+          "evidence": {
+            "report_path": "D:/PSCAD-Workspace/lcc-wp1c-native-closure/concurrent-model-20260908/run-20260908-175551-346/fixed-lcc-dynamic-report.json",
+            "sha256": "226cdd1120d113f7d79c0769df960bc97194d14d1af245f166052a79cedac165",
+            "commit": "a2959fe47bfea0dfd38c75ea694e4c3e28e09ea5"
+          },
+          "evidence_checks": [
+            {
+              "pointer": "/status",
+              "equals": "INCOMPLETE_ANALYSIS"
+            },
+            {
+              "pointer": "/engineering_verdict",
+              "equals": "PASS"
+            },
+            {
+              "pointer": "/golden_verdict",
+              "equals": "INCOMPLETE_ANALYSIS"
+            },
+            {
+              "pointer": "/scope",
+              "equals": "lcc.fixed_autonomous"
+            }
+          ],
+          "note": "WP1C dynamic and physical engineering gates passed at a2959fe; independent reviewed golden and final accepted remain pending. The earlier missing-definition attempt is preserved below; it is not the current engineering result.",
+          "engineering_verdict": "PASS",
+          "golden_verdict": "INCOMPLETE_ANALYSIS"
+        }
+      ],
+      "engineering_verdict": "PASS",
+      "golden_verdict": "INCOMPLETE_ANALYSIS",
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "INCOMPLETE_ANALYSIS"
+        },
+        {
+          "pointer": "/engineering_verdict",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/golden_verdict",
+          "equals": "INCOMPLETE_ANALYSIS"
+        },
+        {
+          "pointer": "/scope",
+          "equals": "lcc.fixed_autonomous"
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\l26fixed\\run-20260926-115423-402\\LCC26Dynamic_PUBLISHED.pscx",
+          "sha256": "f8eff71d33823ac8b5329434e1a3294457d8c2385c13e38fea25305ea8fc2077"
+        },
+        {
+          "path": "D:\\PA\\l26fixed\\run-20260926-115423-402\\.pscad-mcp\\libraries\\cigre_lcc_v1.pslx",
+          "sha256": "1b685a99200898dd733b72e44c04d12af96650dffa64ef1dae04f64434491c3c"
+        },
+        {
+          "path": "D:\\PA\\l26fixed\\run-20260926-115423-402\\normalized-samples.json",
+          "sha256": "5c43dd4a0ea99b6dd48e681a80e552db6a0c3387df57b737515d8b03422d3580"
+        },
+        {
+          "path": "D:\\PA\\l26fixed\\run-20260926-115423-402\\.pscad-mcp\\lcc-builds\\LCC26Dynamic.staging\\LCC26Dynamic.gf42\\LCC26Dynamic_01.out",
+          "sha256": "5828758d6368ec4a3d7910a9c03fee65d3ef2719cfcfc59754cdbd35fde04f24"
+        },
+        {
+          "path": "D:\\PA\\l26fixed\\run-20260926-115423-402\\.pscad-mcp\\lcc-builds\\LCC26Dynamic.staging\\LCC26Dynamic.gf42\\LCC26Dynamic_02.out",
+          "sha256": "d87a70e4d8073879b21e10551b6176ac1088f67cb409dcd1dedf7dc4b828be2f"
+        },
+        {
+          "path": "D:\\PA\\l26fixed\\run-20260926-115423-402\\.pscad-mcp\\lcc-builds\\LCC26Dynamic.staging\\LCC26Dynamic.gf42\\LCC26Dynamic.inf",
+          "sha256": "1bdceccaec3e7cc983ba39db95d99e20a52ee7cf67591cac3ae2b5c74fd1f886"
+        },
+        {
+          "path": "D:\\PA\\l26fixed\\run-20260926-115423-402\\.pscad-mcp\\lcc-builds\\LCC26Dynamic.staging\\LCC26Dynamic.gf42\\LCC26Dynamic.infx",
+          "sha256": "f833351bc83e3ff070bb5af38f14b4e9ce45b525d84b1efde9cbc57901cdf7ee"
+        },
+        {
+          "path": "D:\\PA\\l26fixed\\fixed-lcc-20260926-035029-237\\fixed-lcc-acceptance-report.json",
+          "sha256": "63003bafc9ab105d091bbc3836cacdd916b66cf7c12a79a18baf1fab674bb939"
+        },
+        {
+          "path": "D:\\PA\\o13lcc\\reference-qualification.json",
+          "sha256": "e9d59f7185a3e9442e2b1964c4ed9288dd404f6dcb2f25c542333c855097d8c1"
+        },
+        {
+          "path": "D:\\PA\\o09ref\\reference-probe.json",
+          "sha256": "ca996b9e21afc7f2661c22e450e45c877ad1efe945c5e4079a2d2215b25b6263"
+        }
+      ],
+      "implementation_source_branch": "codex/complete-acceptance",
+      "implementation_integrated_snapshot": "76a0442"
+    },
+    {
+      "scope": "parametric_lcc",
+      "implementation_status": "MERGED",
+      "licensed_status": "PARTIAL",
+      "evidence": {
+        "report_path": "D:\\PA\\i26lcctime\\probe-185837\\report.json",
+        "sha256": "baa78fb7351f9778c6e0a090f98be4eddb798f8a2fefa9ea9ad4107947107f02",
+        "commit": "1d1a4dabaff3b65a5ef92d2732e7ed4112e4531d"
+      },
+      "note": "Three rating plans are analytically feasible but retain thirteen unresolved physical mappings. Optional null ESCR now roundtrips. The 60 uF filter aggregation and 5-45 degree firing-angle side semantics await the user; no rated model acceptance is claimed.",
+      "historical_attempts": [
+        {
+          "licensed_status": "NOT_RUN_ON_INTEGRATED_COMMIT",
+          "evidence": {
+            "report_path": null,
+            "sha256": null,
+            "commit": "bea7b919970a1e323e2b7a14de55cc2f356f3545"
+          },
+          "note": "Parameterized execution is merged; the rating-specific licensed matrix and final independent-reference acceptance remain unverified. Fixed-case engineering PASS does not transfer to this path."
+        },
+        {
+          "licensed_status": "PARTIAL",
+          "evidence": {
+            "report_path": "D:/PA/l26/probe-114428/report.json",
+            "sha256": "bb358ba827788e2d1f99b492b71610f4302a6acd270a186c4a76adff77e610a9",
+            "commit": "dfaa0b020fba863dfe9bdd0ae2b65baec3f9654c"
+          },
+          "evidence_checks": [
+            {
+              "pointer": "/status",
+              "equals": "PASS"
+            },
+            {
+              "pointer": "/scope",
+              "equals": "lcc.parametric_executor_lifecycle_probe"
+            },
+            {
+              "pointer": "/model_accepted",
+              "equals": false
+            },
+            {
+              "pointer": "/source_inputs_immutable",
+              "equals": true
+            },
+            {
+              "pointer": "/source_code_immutable",
+              "equals": true
+            },
+            {
+              "pointer": "/cleanup/owned_process_cleaned",
+              "equals": true
+            }
+          ],
+          "linked_evidence": [
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_01.out",
+              "sha256": "16a9e62126de61fe5fb05a2cedc584897fba6001d64959ae3f4543addd5d710a"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_02.out",
+              "sha256": "251968e956199c8b8dbb1ab0a2e0eb441bb52e817c20069b9bd1a4890b41f744"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_03.out",
+              "sha256": "6a414b67f94605e515efb6beb1145bf9bf236c2a72547e426755ca2cde1915d8"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_04.out",
+              "sha256": "c598d4dd970d8d02f17b5bde0bcedf5edc4c5a3051a2a89343dd786f9b6114f6"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_05.out",
+              "sha256": "5269ea6b479fd82044a9e54d334fe466fea6bcb045d2374621e8c78d0f4b45c6"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\parsed-output.json",
+              "sha256": "3f502e877e5a73b0aaedd79e9041d873835c4c48a33be235627db0914682df62"
+            },
+            {
+              "path": "D:/PA/l26_lifecycle_probe.py",
+              "sha256": "2482c321d4bf02ec77fa7d75fe98224bbafa29d6ee7ec6cb6a5727114e6038f7"
+            }
+          ],
+          "note": "Only the nominal-template low-level executor lifecycle has real load/save/run/output/cleanup evidence. The public rated builder remains blocked by 13 unresolved physical parameter mappings; the power convention is resolved as total system MW, pole-to-ground kV and per-pole kA (bipolar P=2UI, monopolar P=UI). Three fresh 800/900/1000 MW template operating-point diagnostics at fb0b244 confirm the total-power interpretation; see docs/acceptance/lcc-rating-convention.md. No rating-matrix or model acceptance is claimed."
+        }
+      ],
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/scope",
+          "equals": "lcc.parametric_executor_lifecycle_probe"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": false
+        },
+        {
+          "pointer": "/source_inputs_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/source_code_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/cleanup/owned_process_cleaned",
+          "equals": true
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\parsed-output.json",
+          "sha256": "a562d24b17dc2c6aebc790ed4c183b05b6b4c3f7595814e3c767b1d2f0497f23"
+        },
+        {
+          "path": "D:/PSCAD-Workspace/integration-20260926-2a9ed5b/lcc-clock-probe.py",
+          "sha256": "6a418406f5be6c6bfe7e09ede6ec163cd596a8ae242c1a91f411ad892efa5c36"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_01.out",
+          "sha256": "16a9e62126de61fe5fb05a2cedc584897fba6001d64959ae3f4543addd5d710a"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_02.out",
+          "sha256": "251968e956199c8b8dbb1ab0a2e0eb441bb52e817c20069b9bd1a4890b41f744"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_03.out",
+          "sha256": "6a414b67f94605e515efb6beb1145bf9bf236c2a72547e426755ca2cde1915d8"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_04.out",
+          "sha256": "c598d4dd970d8d02f17b5bde0bcedf5edc4c5a3051a2a89343dd786f9b6114f6"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_05.out",
+          "sha256": "5269ea6b479fd82044a9e54d334fe466fea6bcb045d2374621e8c78d0f4b45c6"
+        },
+        {
+          "path": "D:\\PA\\o13lcc\\physical-binding-audit.json",
+          "sha256": "81b65a9e30c6fc88fefa51581f1ea4f70f96c2415984ffb7aa399d11ac2995fd"
+        }
+      ],
+      "implementation_source_branch": "codex/complete-acceptance",
+      "implementation_integrated_snapshot": "1d1a4dabaff3b65a5ef92d2732e7ed4112e4531d"
+    },
+    {
+      "scope": "hvdc_scenarios",
+      "implementation_status": "MERGED",
+      "licensed_status": "PARTIAL",
+      "evidence": {
+        "report_path": "D:/PSCAD-Workspace/mmc-merge-0923-joint-continuation/.pscad-mcp/mmc-builds/19dc807ce0da42278e5b13e5db849f8c/journal.json",
+        "sha256": "95953d8f9e47bb91c48abfa628ebfddc37f458b17291ca263f3ef2ad7574d5fc",
+        "commit": "5613ff7df46e671a9732384c445a99cf500c4559"
+      },
+      "note": "PARTIAL across the HVDC family. The named full-bridge MMC joint scenario has strict EMTDC timing, fault and independent-replay PASS at 5613ff7; other projects still require verified command bindings and their own physical evidence.",
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/physical_acceptance_verified",
+          "equals": true
+        },
+        {
+          "pointer": "/cleanup_pending",
+          "equals": false
+        },
+        {
+          "pointer": "/lease_retained",
+          "equals": false
+        },
+        {
+          "pointer": "/owned_process_cleaned",
+          "equals": true
+        }
+      ]
+    },
+    {
+      "scope": "mmc_stage_a",
+      "implementation_status": "MERGED",
+      "licensed_status": "INCOMPLETE_ANALYSIS",
+      "evidence": {
+        "report_path": null,
+        "sha256": null,
+        "commit": "8872a96f72c039ebca1925b8e6a6cfa8763e7d19"
+      },
+      "note": "Implementation is merged. This historical packaged-AVM scope has no separate complete licensed/golden acceptance; native half-bridge and full-bridge joint results are separate named scopes."
+    },
+    {
+      "scope": "parametric_mmc",
+      "implementation_status": "MERGED",
+      "licensed_status": "PARTIAL",
+      "evidence": {
+        "report_path": "D:/PA/c26v3a/suite-20260926-121407-e4d0b384/report.json",
+        "sha256": "2c3d7d158f5069e3358ad1427500cb2882844bfabcacb43a80a4732821db98c3",
+        "commit": "9cfe1d41dd2113cb4e72e3a285b1da00397a2b6b"
+      },
+      "note": "Nine named AVM requests (six cable and three full-bridge overhead) and one audited full-bridge detailed-PWM reference have their own accepted scopes. PWM electrical evidence belongs to d0e547d and publication validation to 95655d1; overhead AVM evidence belongs to 7432030. Broad parametric MMC remains PARTIAL; other rating matrices, half-bridge overhead and both-fidelity requests require separate qualification.",
+      "historical_attempts": [
+        {
+          "evidence": {
+            "report_path": "D:/PSCAD-Workspace/mmc-parametric-acceptance/mmc-parametric-acceptance-20260828T080837223737Z/mmc-parametric-acceptance-report.json",
+            "sha256": "18975323c2b563d308a81d6e1743ef866bfb66d193be2de04cd4284917d5d4e5",
+            "commit": "aec74dd52f8f4e6d523aba652eff3eec1456198c"
+          },
+          "attempt": {
+            "timestamp": "2026-08-28T16:08:37+08:00",
+            "failure_stage": "scenario_preflight_and_avm_definition_inventory",
+            "failure_code": "HVDC_TIMED_CONTROL_UNAVAILABLE; LCC_DEFINITION_MISSING",
+            "blocking_dependency": "master:dc_bus",
+            "build_evidence": true,
+            "output_evidence": false,
+            "source_hashes_unchanged": true,
+            "preexisting_workspace_immutable": true,
+            "owned_process_cleaned": true
+          },
+          "note": "The opt-in PSCAD 4.6.2 Legacy matrix generated and verified public tline.exe line constants, staged and built the detailed-PWM candidate, then stopped safely because the Legacy backend does not expose strict EMTDC timed-control capability. The AVM child stopped during live definition inventory because installed master.pslx has no master:dc_bus. No licensed PASS is claimed."
+        },
+        {
+          "licensed_status": "PARTIAL",
+          "evidence": {
+            "report_path": "D:/PSCAD-Workspace/mmc-merge-0923-native/suite-20260923-162524-9c8d4f0e/report.json",
+            "sha256": "ffb61ce075bc651036cc370364a76e1d83e63eaf31ba382c7771531cd488c9d2",
+            "commit": "5613ff7df46e671a9732384c445a99cf500c4559"
+          },
+          "evidence_checks": [
+            {
+              "pointer": "/status",
+              "equals": "PASS"
+            },
+            {
+              "pointer": "/model_accepted",
+              "equals": true
+            },
+            {
+              "pointer": "/scope",
+              "equals": "native_avm_full_physical_suite"
+            },
+            {
+              "pointer": "/intrinsic_dc_fault_blocking",
+              "equals": false
+            }
+          ],
+          "note": "The native half-bridge cable AVM default request passes its full normal/four-fault/reload suite at 5613ff7. Other parameter requests and detailed-PWM/full-bridge-AVM builder matrices require their own acceptance. Old timing/dc_bus failures are historical, not universal current blockers."
+        }
+      ],
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/intrinsic_dc_fault_blocking",
+          "equals": false
+        }
+      ],
+      "accepted_subscopes": [
+        "native_mmc_half_bridge_640kv",
+        "native_mmc_half_bridge_500kv_50hz",
+        "native_mmc_half_bridge_640kv_q100",
+        "native_mmc_full_bridge_640kv",
+        "native_mmc_full_bridge_500kv_q100",
+        "native_mmc_full_bridge_800kv_50hz",
+        "parametric_mmc_detailed_pwm",
+        "native_mmc_full_bridge_overhead_640kv",
+        "native_mmc_full_bridge_overhead_500kv_q100",
+        "native_mmc_full_bridge_overhead_800kv_50hz"
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:/PA/c26v3b/suite-20260926-121823-bfb0895a/report.json",
+          "sha256": "1f39ad43cc0a186d45762a226974e80fd6fbef2a60091b0751bdf965ac36ccf1"
+        },
+        {
+          "path": "D:/PA/c26v3c/suite-20260926-121823-af3bb399/report.json",
+          "sha256": "a72d96d6d040aaafd207c3f6c79c1c92b4469832275fbf8a4c7be3a1dafc274c"
+        },
+        {
+          "path": "D:\\PA\\o13fb-matrix-integrity.json",
+          "sha256": "1ca37c5aa3ab9b3aa1780ab84852963fc03ab3e097b1b35f3116b7188c8c1fe5"
+        }
+      ],
+      "implementation_source_branch": "codex/acceptance-oct09",
+      "historical_implementation_source_branch": "codex/complete-acceptance",
+      "historical_implementation_integrated_snapshot": "76a0442"
+    },
+    {
+      "scope": "generic_blueprint_builder",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "evidence": {
+        "report_path": "D:\\PA\\o13b1\\report.json",
+        "sha256": "085188dfdba6c8d83131ea99337ba23b28cef348b1eaf4bc8c0fcdd622a9922c",
+        "commit": "4a6d25344dc19e515bdbc2a188f2d606ed845ca3"
+      },
+      "note": "PSCAD 4.6.2 licensed divider scenario passed: parameter/settings changes, persisted readback, independent reload, compile, run, 4001 fresh samples and physical output checks. The original tutorial, frozen seed and Master remain immutable. All nine operation kinds and arbitrary circuits are not covered.",
+      "historical_attempts": [
+        {
+          "licensed_status": "NOT_RUN_ON_INTEGRATED_COMMIT",
+          "evidence": {
+            "report_path": null,
+            "sha256": null,
+            "commit": null
+          },
+          "note": "Builder implementation is merged; offline/service-contract regression does not establish licensed acceptance of its own generated projects."
+        },
+        {
+          "licensed_status": "PASS",
+          "evidence": {
+            "report_path": "D:\\PA\\o09b10\\report.json",
+            "sha256": "5121f803957704d9afe9d48428a7cdd135ac2ef119c7f988fb191e3f32c5f7ed",
+            "commit": "ffd3af4873237b09d9148414916d7edb73178aeb"
+          },
+          "note": "Initial independently accepted divider scenario; original failed attempts o09b1 through o09b9 remain on disk."
+        }
+      ],
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/sources_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/remaining_owned_processes",
+          "equals": []
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\o13b1.log",
+          "sha256": "23d147a5b1e7f78a515d5c5095b50b4e6d5261febd35ab914139c3e5d2f7e423"
+        }
+      ],
+      "implementation_source_branch": "codex/acceptance-oct09"
+    },
+    {
+      "scope": "native_mmc_half_bridge_640kv",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "evidence": {
+        "report_path": "D:/PA/c26v3a/suite-20260926-121407-e4d0b384/report.json",
+        "sha256": "2c3d7d158f5069e3358ad1427500cb2882844bfabcacb43a80a4732821db98c3",
+        "commit": "9cfe1d41dd2113cb4e72e3a285b1da00397a2b6b"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/intrinsic_dc_fault_blocking",
+          "equals": false
+        }
+      ],
+      "request": {
+        "active_power_mw": 1000.0,
+        "converter": "half_bridge",
+        "dc_link": {
+          "kind": "cable",
+          "length_km": 100.0
+        },
+        "dc_voltage_kv": 640.0,
+        "engineering_overrides": {},
+        "frequency_hz": 60.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 1.0,
+        "reactive_power_mvar": 0.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "intrinsic_dc_fault_blocking": false,
+      "limitations": [
+        "individual_submodule_balance_not_modeled",
+        "switching_stress_not_modeled",
+        "switching_harmonics_not_modeled",
+        "thermal_not_modeled"
+      ],
+      "note": "Six-stage normal/four-fault/independent-reload suite passed at 9cfe1d4 for this exact request, with empty engineering overrides. No acceptance transfer to other ratings, full-bridge models, switching/thermal behavior or whole-program WP6. The previously accepted main implementation at 5613ff7 is retained in historical_attempts; its six-stage PASS is not replaced by a claim that the new implementation is merged.",
+      "historical_attempts": [
+        {
+          "licensed_status": "PASS",
+          "evidence": {
+            "report_path": "D:/PSCAD-Workspace/mmc-merge-0923-native/suite-20260923-162524-9c8d4f0e/report.json",
+            "sha256": "ffb61ce075bc651036cc370364a76e1d83e63eaf31ba382c7771531cd488c9d2",
+            "commit": "5613ff7df46e671a9732384c445a99cf500c4559"
+          },
+          "evidence_checks": [
+            {
+              "pointer": "/status",
+              "equals": "PASS"
+            },
+            {
+              "pointer": "/model_accepted",
+              "equals": true
+            },
+            {
+              "pointer": "/scope",
+              "equals": "native_avm_full_physical_suite"
+            },
+            {
+              "pointer": "/intrinsic_dc_fault_blocking",
+              "equals": false
+            }
+          ],
+          "note": "Normal operation, AC three-phase, AC single-line-ground, DC pole-pole, DC pole-ground and independent portable reload passed for this request at the recorded revision. Not whole-program WP6 or acceptance of other ratings."
+        }
+      ],
+      "implementation_source_branch": "codex/complete-acceptance",
+      "implementation_integrated_snapshot": "76a0442"
+    },
+    {
+      "scope": "mmc_full_bridge_joint_462",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "evidence": {
+        "report_path": "D:/PSCAD-Workspace/mmc-merge-0923-joint-continuation/.pscad-mcp/mmc-builds/19dc807ce0da42278e5b13e5db849f8c/journal.json",
+        "sha256": "95953d8f9e47bb91c48abfa628ebfddc37f458b17291ca263f3ef2ad7574d5fc",
+        "commit": "5613ff7df46e671a9732384c445a99cf500c4559"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/scope",
+          "equals": "fresh_joint_after_publication"
+        },
+        {
+          "pointer": "/physical_acceptance_verified",
+          "equals": true
+        },
+        {
+          "pointer": "/owned_process_cleaned",
+          "equals": true
+        },
+        {
+          "pointer": "/cleanup_pending",
+          "equals": false
+        },
+        {
+          "pointer": "/lease_retained",
+          "equals": false
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PSCAD-Workspace\\mmc-merge-0923-joint-continuation\\joint\\accepted-preparation.json",
+          "sha256": "d044cef51f35abdcd6079b2976519c435f5cdb2532acfdd95a97460187097f8f"
+        },
+        {
+          "path": "D:\\PSCAD-Workspace\\mmc-merge-0923-joint-continuation\\joint\\JointFaultCase.pscx",
+          "sha256": "47e0437b993131be291fd1074a6dc0368c45a17a8487cd98443b4ae3a16d39c6"
+        }
+      ],
+      "note": "Published full-bridge model joint scenario: first run and independent replay each passed 122 physical checks and strict event timing at 5613ff7. This does not accept arbitrary detailed-PWM ratings, full-bridge AVM, or an unverified raw-template entry path."
+    },
+    {
+      "scope": "modern_core_5",
+      "implementation_status": "MERGED",
+      "licensed_status": "NOT_RUN_ON_INTEGRATED_COMMIT",
+      "evidence": {
+        "report_path": null,
+        "sha256": null,
+        "commit": null
+      },
+      "note": "PSCAD 5.x acceptance was explicitly excluded by the user on 2026-10-13. Its historical untested status is retained.",
+      "linked_evidence": [
+        {
+          "path": "D:/PA/c26-environment.json",
+          "sha256": "a856dba0c0ea4fde801529586f21e3ec273ab4ce394269f3243504b7a3293041"
+        }
+      ],
+      "required_in_this_task": false
+    },
+    {
+      "scope": "lcc_parametric_executor_462",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "evidence": {
+        "report_path": "D:\\PA\\i26lcctime\\probe-185837\\report.json",
+        "sha256": "baa78fb7351f9778c6e0a090f98be4eddb798f8a2fefa9ea9ad4107947107f02",
+        "commit": "1d1a4dabaff3b65a5ef92d2732e7ed4112e4531d"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/scope",
+          "equals": "lcc.parametric_executor_lifecycle_probe"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": false
+        },
+        {
+          "pointer": "/source_inputs_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/source_code_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/cleanup/owned_process_cleaned",
+          "equals": true
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\parsed-output.json",
+          "sha256": "a562d24b17dc2c6aebc790ed4c183b05b6b4c3f7595814e3c767b1d2f0497f23"
+        },
+        {
+          "path": "D:/PSCAD-Workspace/integration-20260926-2a9ed5b/lcc-clock-probe.py",
+          "sha256": "6a418406f5be6c6bfe7e09ede6ec163cd596a8ae242c1a91f411ad892efa5c36"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_01.out",
+          "sha256": "16a9e62126de61fe5fb05a2cedc584897fba6001d64959ae3f4543addd5d710a"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_02.out",
+          "sha256": "251968e956199c8b8dbb1ab0a2e0eb441bb52e817c20069b9bd1a4890b41f744"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_03.out",
+          "sha256": "6a414b67f94605e515efb6beb1145bf9bf236c2a72547e426755ca2cde1915d8"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_04.out",
+          "sha256": "c598d4dd970d8d02f17b5bde0bcedf5edc4c5a3051a2a89343dd786f9b6114f6"
+        },
+        {
+          "path": "D:\\PA\\i26lcctime\\probe-185837\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_05.out",
+          "sha256": "5269ea6b479fd82044a9e54d334fe466fea6bcb045d2374621e8c78d0f4b45c6"
+        }
+      ],
+      "note": "Executor lifecycle probe only: original template at nominal frequency, five fresh OUT parts, immutable source/Master, owned cleanup. model_accepted=false; not the public rated builder or a physical/golden acceptance. The executor clock repair was reverified on Python 3.13.15 at 1d1a4da: new five-part output, unchanged inputs/code and owned cleanup. This remains a lifecycle probe with model_accepted=false.",
+      "implementation_source_branch": "codex/complete-acceptance",
+      "implementation_integrated_snapshot": "1d1a4dabaff3b65a5ef92d2732e7ed4112e4531d",
+      "historical_attempts": [
+        {
+          "licensed_status": "PASS",
+          "evidence": {
+            "report_path": "D:/PA/l26/probe-114428/report.json",
+            "sha256": "bb358ba827788e2d1f99b492b71610f4302a6acd270a186c4a76adff77e610a9",
+            "commit": "dfaa0b020fba863dfe9bdd0ae2b65baec3f9654c"
+          },
+          "evidence_checks": [
+            {
+              "pointer": "/status",
+              "equals": "PASS"
+            },
+            {
+              "pointer": "/scope",
+              "equals": "lcc.parametric_executor_lifecycle_probe"
+            },
+            {
+              "pointer": "/model_accepted",
+              "equals": false
+            },
+            {
+              "pointer": "/source_inputs_immutable",
+              "equals": true
+            },
+            {
+              "pointer": "/source_code_immutable",
+              "equals": true
+            },
+            {
+              "pointer": "/cleanup/owned_process_cleaned",
+              "equals": true
+            }
+          ],
+          "linked_evidence": [
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_01.out",
+              "sha256": "16a9e62126de61fe5fb05a2cedc584897fba6001d64959ae3f4543addd5d710a"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_02.out",
+              "sha256": "251968e956199c8b8dbb1ab0a2e0eb441bb52e817c20069b9bd1a4890b41f744"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_03.out",
+              "sha256": "6a414b67f94605e515efb6beb1145bf9bf236c2a72547e426755ca2cde1915d8"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_04.out",
+              "sha256": "c598d4dd970d8d02f17b5bde0bcedf5edc4c5a3051a2a89343dd786f9b6114f6"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\LccLifecycle\\LccLifecycle.gf42\\LccLifecycle_05.out",
+              "sha256": "5269ea6b479fd82044a9e54d334fe466fea6bcb045d2374621e8c78d0f4b45c6"
+            },
+            {
+              "path": "D:\\PA\\l26\\probe-114428\\parsed-output.json",
+              "sha256": "3f502e877e5a73b0aaedd79e9041d873835c4c48a33be235627db0914682df62"
+            },
+            {
+              "path": "D:/PA/l26_lifecycle_probe.py",
+              "sha256": "2482c321d4bf02ec77fa7d75fe98224bbafa29d6ee7ec6cb6a5727114e6038f7"
+            }
+          ],
+          "note": "Executor lifecycle probe only: original template at nominal frequency, five fresh OUT parts, immutable source/Master, owned cleanup. model_accepted=false; not the public rated builder or a physical/golden acceptance."
+        }
+      ]
+    },
+    {
+      "scope": "native_mmc_half_bridge_500kv_50hz",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "evidence": {
+        "report_path": "D:/PA/c26v3b/suite-20260926-121823-bfb0895a/report.json",
+        "sha256": "1f39ad43cc0a186d45762a226974e80fd6fbef2a60091b0751bdf965ac36ccf1",
+        "commit": "9cfe1d41dd2113cb4e72e3a285b1da00397a2b6b"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/intrinsic_dc_fault_blocking",
+          "equals": false
+        }
+      ],
+      "request": {
+        "active_power_mw": 750.0,
+        "converter": "half_bridge",
+        "dc_link": {
+          "kind": "cable",
+          "length_km": 100.0
+        },
+        "dc_voltage_kv": 500.0,
+        "engineering_overrides": {},
+        "frequency_hz": 50.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 1.0,
+        "reactive_power_mvar": -75.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 180.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 190.0,
+          "short_circuit_ratio": 4.0,
+          "x_over_r": 8.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "intrinsic_dc_fault_blocking": false,
+      "limitations": [
+        "individual_submodule_balance_not_modeled",
+        "switching_stress_not_modeled",
+        "switching_harmonics_not_modeled",
+        "thermal_not_modeled"
+      ],
+      "note": "Six-stage normal/four-fault/independent-reload suite passed at 9cfe1d4 for this exact request, with empty engineering overrides. No acceptance transfer to other ratings, full-bridge models, switching/thermal behavior or whole-program WP6.",
+      "implementation_source_branch": "codex/complete-acceptance",
+      "implementation_integrated_snapshot": "76a0442"
+    },
+    {
+      "scope": "native_mmc_half_bridge_640kv_q100",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "evidence": {
+        "report_path": "D:/PA/c26v3c/suite-20260926-121823-af3bb399/report.json",
+        "sha256": "a72d96d6d040aaafd207c3f6c79c1c92b4469832275fbf8a4c7be3a1dafc274c",
+        "commit": "9cfe1d41dd2113cb4e72e3a285b1da00397a2b6b"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/intrinsic_dc_fault_blocking",
+          "equals": false
+        }
+      ],
+      "request": {
+        "active_power_mw": 1000.0,
+        "converter": "half_bridge",
+        "dc_link": {
+          "kind": "cable",
+          "length_km": 100.0
+        },
+        "dc_voltage_kv": 640.0,
+        "engineering_overrides": {},
+        "frequency_hz": 60.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 1.0,
+        "reactive_power_mvar": 100.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "intrinsic_dc_fault_blocking": false,
+      "limitations": [
+        "individual_submodule_balance_not_modeled",
+        "switching_stress_not_modeled",
+        "switching_harmonics_not_modeled",
+        "thermal_not_modeled"
+      ],
+      "note": "Six-stage normal/four-fault/independent-reload suite passed at 9cfe1d4 for this exact request, with empty engineering overrides. No acceptance transfer to other ratings, full-bridge models, switching/thermal behavior or whole-program WP6.",
+      "implementation_source_branch": "codex/complete-acceptance",
+      "implementation_integrated_snapshot": "76a0442"
+    },
+    {
+      "scope": "native_average_arm_462",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "evidence": {
+        "report_path": "D:/PA/c26arm/attempt-20260926-121454-0c1f8eb6/report.json",
+        "sha256": "340f49f7ed5a9673ee7c131b17380d27f2f028902fd252744c2299a0880f07a4",
+        "commit": "9cfe1d41dd2113cb4e72e3a285b1da00397a2b6b"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/component_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": false
+        },
+        {
+          "pointer": "/source_inputs_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/source_code_immutable",
+          "equals": true
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\c26arm\\attempt-20260926-121454-0c1f8eb6\\before-run.exe",
+          "sha256": "23380233ff842467933022134d8d176156a4df6c9ece3f333e63a95916b4e7eb"
+        },
+        {
+          "path": "D:\\PA\\c26arm\\attempt-20260926-121454-0c1f8eb6\\model\\average_arm_fixture.gf42\\average_arm_fixture.exe",
+          "sha256": "23380233ff842467933022134d8d176156a4df6c9ece3f333e63a95916b4e7eb"
+        },
+        {
+          "path": "D:\\PA\\c26arm\\attempt-20260926-121454-0c1f8eb6\\model\\average_arm_fixture.pscx",
+          "sha256": "968d2e401989eb0df2ebf95e597407792fcfad28287088a52d66e6731cca2d04"
+        },
+        {
+          "path": "D:\\PA\\c26arm\\attempt-20260926-121454-0c1f8eb6\\model\\mmc_average_arm.pslx",
+          "sha256": "48ba3e2048b6fda2988d0dccd7cee6717cffb7f0bac33b321ff7194e49cd6b81"
+        }
+      ],
+      "note": "Isolated native half-bridge average-arm charge/discharge/blocked behavior passed after the empty-capacitor coupling repair. Component acceptance only, not a complete converter or intrinsic DC fault blocking claim.",
+      "implementation_source_branch": "codex/complete-acceptance",
+      "implementation_integrated_snapshot": "76a0442"
+    },
+    {
+      "scope": "native_mmc_full_bridge_640kv",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "request": {
+        "active_power_mw": 1000.0,
+        "converter": "full_bridge",
+        "dc_link": {
+          "kind": "cable",
+          "length_km": 100.0
+        },
+        "dc_voltage_kv": 640.0,
+        "engineering_overrides": {},
+        "frequency_hz": 60.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 1.0,
+        "reactive_power_mvar": 0.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "evidence": {
+        "report_path": "D:\\PA\\f13f\\suite-20261013-185011-6cf6dd58\\report.json",
+        "sha256": "4beea4f6fa3d343899935d7b0cfbcc632fbde4af16f21a416a650e497c574019",
+        "commit": "1d39dc9521e3f9c343e38a7bcddeb263da829ba1"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/request/converter",
+          "equals": "full_bridge"
+        }
+      ],
+      "accepted_project": "D:\\PA\\f13f\\suite-20261013-185011-6cf6dd58\\reload\\attempt-20261013-191022-691c8517\\model\\AVM_d759a4cc9498_avm_0.pscx",
+      "accepted_library": "D:\\PA\\f13f\\suite-20261013-185011-6cf6dd58\\reload\\attempt-20261013-191022-691c8517\\model\\cigre_mmc_avm_v1.pslx",
+      "intrinsic_dc_fault_blocking": false,
+      "note": "Full-bridge cable AVM: normal cold-start/steady/steps/reversal, four physical fault cases and portable independent reload passed. Physical bidirectional arm clamps and sixteen finite-resistance auxiliary precharge sources are present. Separate intrinsic blocking without external isolation is not certified; individual cell balance, device stress, switching harmonics and thermal behavior are not modeled.",
+      "implementation_source_branch": "codex/acceptance-oct09"
+    },
+    {
+      "scope": "native_mmc_full_bridge_500kv_q100",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "request": {
+        "active_power_mw": 750.0,
+        "converter": "full_bridge",
+        "dc_link": {
+          "kind": "cable",
+          "length_km": 100.0
+        },
+        "dc_voltage_kv": 500.0,
+        "engineering_overrides": {},
+        "frequency_hz": 60.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 0.5,
+        "reactive_power_mvar": 100.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 180.0,
+          "short_circuit_ratio": 4.0,
+          "x_over_r": 8.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 180.0,
+          "short_circuit_ratio": 4.0,
+          "x_over_r": 8.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "evidence": {
+        "report_path": "D:\\PA\\f13g\\suite-20261013-185504-c368baf9\\report.json",
+        "sha256": "6cbedfcbb5d009c7aa8ff29f1e44b5e991caaba6c2a5dea4dde430692a22da42",
+        "commit": "1d39dc9521e3f9c343e38a7bcddeb263da829ba1"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/request/converter",
+          "equals": "full_bridge"
+        }
+      ],
+      "accepted_project": "D:\\PA\\f13g\\suite-20261013-185504-c368baf9\\reload\\attempt-20261013-191401-1d959a28\\model\\AVM_bf86b6462ffa_avm_0.pscx",
+      "accepted_library": "D:\\PA\\f13g\\suite-20261013-185504-c368baf9\\reload\\attempt-20261013-191401-1d959a28\\model\\cigre_mmc_avm_v1.pslx",
+      "intrinsic_dc_fault_blocking": false,
+      "note": "Full-bridge cable AVM: normal cold-start/steady/steps/reversal, four physical fault cases and portable independent reload passed. Physical bidirectional arm clamps and sixteen finite-resistance auxiliary precharge sources are present. Separate intrinsic blocking without external isolation is not certified; individual cell balance, device stress, switching harmonics and thermal behavior are not modeled.",
+      "implementation_source_branch": "codex/acceptance-oct09"
+    },
+    {
+      "scope": "native_mmc_full_bridge_800kv_50hz",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "request": {
+        "active_power_mw": 1200.0,
+        "converter": "full_bridge",
+        "dc_link": {
+          "kind": "cable",
+          "length_km": 100.0
+        },
+        "dc_voltage_kv": 800.0,
+        "engineering_overrides": {},
+        "frequency_hz": 50.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 0.8,
+        "reactive_power_mvar": -120.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 287.0,
+          "short_circuit_ratio": 6.0,
+          "x_over_r": 12.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 287.0,
+          "short_circuit_ratio": 6.0,
+          "x_over_r": 12.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "evidence": {
+        "report_path": "D:\\PA\\f13h\\suite-20261013-185514-2ba8e35b\\report.json",
+        "sha256": "ae97fd29dc8bf49d95a3c235e792e314a93056f7416348668bc9b8e722e4b3b9",
+        "commit": "1d39dc9521e3f9c343e38a7bcddeb263da829ba1"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/request/converter",
+          "equals": "full_bridge"
+        }
+      ],
+      "accepted_project": "D:\\PA\\f13h\\suite-20261013-185514-2ba8e35b\\reload\\attempt-20261013-191419-b97a249b\\model\\AVM_63c82ad24947_avm_0.pscx",
+      "accepted_library": "D:\\PA\\f13h\\suite-20261013-185514-2ba8e35b\\reload\\attempt-20261013-191419-b97a249b\\model\\cigre_mmc_avm_v1.pslx",
+      "intrinsic_dc_fault_blocking": false,
+      "note": "Full-bridge cable AVM: normal cold-start/steady/steps/reversal, four physical fault cases and portable independent reload passed. Physical bidirectional arm clamps and sixteen finite-resistance auxiliary precharge sources are present. Separate intrinsic blocking without external isolation is not certified; individual cell balance, device stress, switching harmonics and thermal behavior are not modeled.",
+      "implementation_source_branch": "codex/acceptance-oct09"
+    },
+    {
+      "scope": "parametric_mmc_detailed_pwm",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "evidence": {
+        "report_path": "D:\\PA\\pwm14\\public-v6\\report.json",
+        "sha256": "bf099c66d2c7b6ec2a074f6b3a9f0b117ddddf05b54269fb1dac18c604724136",
+        "commit": "95655d1e06c45eda820b4ba22d2fefded55e1e39"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/scope",
+          "equals": "mmc.detailed_pwm.routed_reference.public_builder"
+        },
+        {
+          "pointer": "/stage",
+          "equals": "finished"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/parent_status/state",
+          "equals": "published"
+        },
+        {
+          "pointer": "/parent_status/engines/0/candidate_result/validation/scenario_count",
+          "equals": 11
+        },
+        {
+          "pointer": "/independent_validation/accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/published_normal/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/sources_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/published_project_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/published_support_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/remaining_owned_processes",
+          "equals": []
+        }
+      ],
+      "remaining_work_class": "other_parameter_requests_require_separate_qualification",
+      "note": "The explicit 640 kV/1000 MW/Q0/60 Hz/230 kV/SCR5/XR10/200 km overhead full-bridge detailed-PWM reference passes eleven scenes, untimed editable delivery and independent saved-model reload (5698 checks), plus a fresh direct run of the published file (404 checks). The unchanged electrical matrix is hash-checked and re-evaluated for a publication-only repair. All 337 real channels, twelve arms, actual isolation/fault branches, 0.5 s recovery, copied compiler inputs, saved-file identities and owned cleanup are verified. Other ratings and engineering overrides are rejected; this does not certify both-fidelity requests or intrinsic blocking without external isolation.",
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\o13pwm2\\diagnostic-case.json",
+          "sha256": "9fc06ac5cc102c38edb47de02e04828f2287cab504212647385617fc393de32c"
+        },
+        {
+          "path": "D:\\PA\\o13-toolchain-pwm-observations.json",
+          "sha256": "411ddde24aba0d502d8c9765ca90f0302e2b4f5f4a29d42543e3af8134c815fc"
+        },
+        {
+          "path": "D:\\PA\\o13vendor\\source-search.json",
+          "sha256": "0f28613f8d7a270f0678c7ee24d173b323d8b836a6c3126ddcb57cd643ec0db6"
+        },
+        {
+          "path": "D:\\PA\\pwm14\\public-v6\\MMC_PWM_pwm_acceptance.json",
+          "sha256": "018bc4e66d16f49f2974028ffcafcf45ab201e884c8ff3b7f316d34f186f89a4"
+        },
+        {
+          "path": "D:\\PA\\pwm14\\final-evidence-20261015.json",
+          "sha256": "5162dc354a3904817ca83a4683d24f102da7ea60a0ea0b767d49d761fe46063c"
+        },
+        {
+          "path": "D:\\PA\\pwm14\\package-v3\\verification.json",
+          "sha256": "59fb5ba9f35e12fb8294b188aef59eb94d13aba5a305b213b6cb4ca4e45fc125"
+        }
+      ],
+      "implementation_source_branch": "codex/mmc-detailed-pwm",
+      "historical_attempts": [
+        {
+          "licensed_status": "INCOMPLETE_ANALYSIS",
+          "evidence": {
+            "report_path": "D:\\PA\\o13pwm3\\diagnostic-case.json",
+            "sha256": "365534bbb266fe33d3eed1a94609458fe94210cd38a162a93318c5afdec9184e",
+            "commit": "a87efca8fe291e93f5e6e9dab0ea11872810afe6"
+          },
+          "evidence_checks": [
+            {
+              "pointer": "/status",
+              "equals": "INCOMPLETE_ANALYSIS"
+            },
+            {
+              "pointer": "/owned_process_cleaned",
+              "equals": true
+            },
+            {
+              "pointer": "/source_inputs_unchanged",
+              "equals": true
+            },
+            {
+              "pointer": "/error/code",
+              "equals": "HVDC_MAPPING_MISSING"
+            }
+          ],
+          "note": "Embedded timing setup is connected. Invalid default OnOff/Dblk/fault-option bindings were removed after real source inspection: OnOff is neither declared nor routed. All eleven scenarios remain required. A prepared PWM model with verified real command routing, rating changes, units/polarity and measurement bindings is required before licensed physical acceptance.",
+          "remaining_work_class": "unverified_model_control_interface_and_implementation"
+        },
+        {
+          "licensed_status": "FAIL",
+          "evidence": {
+            "report_path": "D:\\PA\\pwm14\\public-v5\\report.json",
+            "sha256": "49581aea4b1018e3ef3dbf446a88e43b858b5cd7d711852647e63caf58068d6b",
+            "commit": "d0e547d7fe694d6d733c113b34a7f1623536ffe4"
+          },
+          "note": "All eleven scenes, untimed delivery and independent reload passed 5698 physical checks; final publication safely refused to reset an unsaved runtime project. Frozen models kept their hashes after owned cleanup. Superseded by the independent publication at the named revision."
+        }
+      ],
+      "request": {
+        "schema_version": 1,
+        "model_fidelity": "detailed_pwm",
+        "topology": "two_terminal_symmetrical_monopole",
+        "converter": "full_bridge",
+        "dc_voltage_kv": 640.0,
+        "active_power_mw": 1000.0,
+        "reactive_power_mvar": 0.0,
+        "frequency_hz": 60.0,
+        "station_p": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "dc_link": {
+          "kind": "overhead_line",
+          "length_km": 200.0
+        },
+        "power_reversal_time_s": 0.5,
+        "engineering_overrides": {}
+      },
+      "intrinsic_dc_fault_blocking": false,
+      "electrical_producer_commit": "d0e547d7fe694d6d733c113b34a7f1623536ffe4",
+      "publication_producer_commit": "95655d1e06c45eda820b4ba22d2fefded55e1e39"
+    },
+    {
+      "scope": "native_full_bridge_average_arm_462",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "evidence": {
+        "report_path": "D:\\PA\\o13fb2\\attempt-20261013-181151-87715cd1\\report.json",
+        "sha256": "4df310f5e5adf78c07f6a05177f99af85a55d1f933c187304db3e7ac5113bd4d",
+        "commit": "ecae4782d5dcf37c88df5ef8bc7004c9f45e3d71"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/component_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": false
+        },
+        {
+          "pointer": "/source_inputs_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/source_code_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/cleanup/owned_process_cleaned",
+          "equals": true
+        }
+      ],
+      "note": "Isolated native full-bridge arm passes six charge/discharge/block/negative-insertion windows with signed power and energy checks. This component-only record is distinct from the three complete converter suites.",
+      "implementation_source_branch": "codex/acceptance-oct09"
+    },
+    {
+      "scope": "corpus_moxing_462_v2_subset",
+      "implementation_status": "MERGED",
+      "licensed_status": "PARTIAL",
+      "evidence": {
+        "report_path": "D:\\PA\\o13corpus\\verification-report.json",
+        "sha256": "d63218a6230fb5d37f76f2a28e6b742ca0ef089885b043812f14780b4b8c2052",
+        "commit": "bbb3a81448cb85affacabd93d20b1ac256bf4e18"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PARTIAL"
+        },
+        {
+          "pointer": "/migration_complete",
+          "equals": false
+        },
+        {
+          "pointer": "/sources_immutable",
+          "equals": true
+        },
+        {
+          "pointer": "/verification/status",
+          "equals": "verified"
+        },
+        {
+          "pointer": "/regeneration/status",
+          "equals": "identical"
+        }
+      ],
+      "note": "Three 4.6.2 projects generated, verified and byte-identically regenerated; the zipped subset and file-hash index remain outside package assets. Full four-project migration requires immutable master@4.6.3; no source-version substitution or partial package promotion was made.",
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\o13corpus\\artifact-index.json",
+          "sha256": "bc166c62c5a68a728a7a234eca3dd7886e7dee0ec30113196d667a2683a5495f"
+        },
+        {
+          "path": "D:\\PA\\o13corpus\\moxing_462_v2_subset.zip",
+          "sha256": "bc6a1e9d448099017a5de70ea38cba1f42783f82e0152e9e9741c85f4df0574b"
+        }
+      ],
+      "implementation_source_branch": "codex/acceptance-oct09"
+    },
+    {
+      "scope": "parameter_sweep_recovery_and_metrics_462",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "evidence": {
+        "report_path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\final-evidence-audit.json",
+        "sha256": "52e29bd00549c5ad0a8fc39fa75a828b1d70a1d21cb96fc4df638abb8bf0acbe",
+        "commit": "144ba5fba0eb20c77c26197cc53c95245cb3211e"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": false
+        },
+        {
+          "pointer": "/tested_commit",
+          "equals": "144ba5fba0eb20c77c26197cc53c95245cb3211e"
+        },
+        {
+          "pointer": "/reports/recovery/status",
+          "equals": "PASS"
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\recovery-20261014-032834-b2210f2b\\report.json",
+          "sha256": "e52e90b68b54da61b0a44551af233ec6eff7d27efc267c5963ea66721a98339b"
+        },
+        {
+          "path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\source-metadata-diagnosis.json",
+          "sha256": "a5beb7d54d302a290ef74bc2dac8a2f87a296c6415cf17642feddc19278140c9"
+        },
+        {
+          "path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\request-v2.json",
+          "sha256": "cc54b51e9ecdf3468a54e67b5c0203b6257010ecad2527a98c2c6a68984fb208"
+        }
+      ],
+      "note": "Fresh three-scenario Legacy cancellation/cross-process restart and intentional crash/orphan guard pass all 62 checks. Independent audit passes 58 checks and binds 54 immutable files. Completed scenario result hashes are preserved, interrupted attempts remain recorded, only verified owned instances are cleaned, and all final instances exit. Energy/I2t/peak/threshold metrics retain bounded-sample scope and explicit units. The voltage-divider seed current PGB metadata is corrected only in a new source copy. Workflow scope only; no full electrical model acceptance.",
+      "implementation_source_branch": "codex/sweep-recovery-metrics",
+      "historical_attempts": [
+        {
+          "licensed_status": "FAIL",
+          "evidence": {
+            "report_path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\recovery-20261014-031735-cd8aeeb8\\report.json",
+            "sha256": "8c621f193fee9f1eb3687b88e2333e0cee666f31a07f87ba9cb3812a08ec7695",
+            "commit": "aa2fcbef800787930258ca6c41ae7e9851b90583"
+          },
+          "note": "A requested unit conflicts with retained metadata. Preserved; superseded only by the fresh named workflow scope."
+        },
+        {
+          "licensed_status": "FAIL",
+          "evidence": {
+            "report_path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\recovery-20261014-032030-c38cc200\\report.json",
+            "sha256": "53c7dcd24803c3d9c636f67e5541189dbdb78a6303a4f3c9947aaa85f5982a10",
+            "commit": "aa2fcbef800787930258ca6c41ae7e9851b90583"
+          },
+          "note": "A required artifact is missing. Preserved; superseded only by the fresh named workflow scope."
+        },
+        {
+          "licensed_status": "FAIL",
+          "evidence": {
+            "report_path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\recovery-20261014-032426-3139517b\\report.json",
+            "sha256": "24d4d1ea86c070aa03935c463d1360bd487bf29c4752299a3cc36370cc396daa",
+            "commit": "faf66fded343bb32b2d27890629da2c3d0d2168e"
+          },
+          "note": "A child executable is outside the owned attempt; refusing termination. Preserved; superseded only by the fresh named workflow scope."
+        }
+      ],
+      "implementation_integrated_from_commit": "dd5638ca27679d1f8fdc212c619a6cdf416b8f75",
+      "implementation_integrated_into": "local main"
+    },
+    {
+      "scope": "parameter_sweep_psout",
+      "implementation_status": "MERGED",
+      "licensed_status": "PARTIAL",
+      "evidence": {
+        "report_path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\psout-audit-20261014-032913-7a429b68\\report.json",
+        "sha256": "8f9a9e627fda222a415b9327f6246e7858d6e39a1b986817f62657bdf3714f2d",
+        "commit": "144ba5fba0eb20c77c26197cc53c95245cb3211e"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/psout_file_verified",
+          "equals": true
+        },
+        {
+          "pointer": "/workflow_accepted",
+          "equals": false
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": false
+        },
+        {
+          "pointer": "/fresh_simulation",
+          "equals": false
+        },
+        {
+          "pointer": "/unit_certification",
+          "equals": false
+        },
+        {
+          "pointer": "/tested_commit",
+          "equals": "144ba5fba0eb20c77c26197cc53c95245cb3211e"
+        }
+      ],
+      "linked_evidence": [
+        {
+          "path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\psout-audit-20261014-032913-7a429b68\\attempts\\vendor-fixture\\outputs\\Cigre.psout",
+          "sha256": "e1773945d2e3d28bcc50537dbd8ab4587a729a5f9f42a49e9dc75dfbe863e56b"
+        },
+        {
+          "path": "D:\\PSCAD-Workspace\\sweep-recovery-metrics-20261014\\psout-prerequisites.json",
+          "sha256": "5cf12bb0c16f6a25b40788cd716e910fa68592bafe541bb6a504c2a15ed53b51"
+        }
+      ],
+      "remaining_work_class": "native_psout_generation_unavailable_in_current_backend_and_unverified_executor",
+      "note": "Vendor Cigre.psout file replay passes 10 independent checks: both selected channels retain all 2001 native samples and matching domains, energy/I2t agree with independent Simpson calculations, declarations and hashes remain intact. Explicit request units are not separately certified. This is existing-file reader evidence; fresh PSOUT-producing simulation and end-to-end PSOUT sweep remain unverified. Only 4.6.2 installations were observed and the current sweep executor requires Legacy. A native PSOUT-capable licensed installation, a verified executor and reviewed source are needed.",
+      "implementation_source_branch": "codex/sweep-recovery-metrics",
+      "implementation_integrated_from_commit": "dd5638ca27679d1f8fdc212c619a6cdf416b8f75",
+      "implementation_integrated_into": "local main"
+    },
+    {
+      "scope": "native_mmc_full_bridge_overhead_640kv",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "request": {
+        "active_power_mw": 1000.0,
+        "converter": "full_bridge",
+        "dc_link": {
+          "kind": "overhead_line",
+          "length_km": 200.0
+        },
+        "dc_voltage_kv": 640.0,
+        "engineering_overrides": {},
+        "frequency_hz": 60.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 1.0,
+        "reactive_power_mvar": 0.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 230.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "evidence": {
+        "report_path": "D:\\PA\\h14h\\suite-20261014-124252-a37f249c\\report.json",
+        "sha256": "daedb281c77e95db723911893de77501a202ffa9d4586b5ecdfaf40820bd585d",
+        "commit": "743203006a60333c02dfdd13216cd13756f68f84"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/request",
+          "equals": {
+            "active_power_mw": 1000.0,
+            "converter": "full_bridge",
+            "dc_link": {
+              "kind": "overhead_line",
+              "length_km": 200.0
+            },
+            "dc_voltage_kv": 640.0,
+            "engineering_overrides": {},
+            "frequency_hz": 60.0,
+            "model_fidelity": "average_value",
+            "power_reversal_time_s": 1.0,
+            "reactive_power_mvar": 0.0,
+            "schema_version": 1,
+            "station_p": {
+              "ac_voltage_kv": 230.0,
+              "short_circuit_ratio": 5.0,
+              "x_over_r": 10.0
+            },
+            "station_vdc": {
+              "ac_voltage_kv": 230.0,
+              "short_circuit_ratio": 5.0,
+              "x_over_r": 10.0
+            },
+            "topology": "two_terminal_symmetrical_monopole"
+          }
+        },
+        {
+          "pointer": "/failed_checks",
+          "equals": []
+        },
+        {
+          "pointer": "/checks/independent_reload",
+          "equals": true
+        },
+        {
+          "pointer": "/intrinsic_dc_fault_blocking",
+          "equals": false
+        }
+      ],
+      "accepted_project": "D:\\PA\\h14h\\suite-20261014-124252-a37f249c\\reload\\attempt-20261014-130627-394e7d81\\model\\AVM_1cbcfc73a0d6_avm_0.pscx",
+      "accepted_library": "D:\\PA\\h14h\\suite-20261014-124252-a37f249c\\reload\\attempt-20261014-130627-394e7d81\\model\\cigre_mmc_avm_v1.pslx",
+      "intrinsic_dc_fault_blocking": false,
+      "note": "Full-bridge 200 km overhead AVM with audited installed flat-tower geometry, fresh frequency-dependent phase constants, four passive series RC pole-to-ground filters, cold-start physical precharge and external AC/DC fault isolation. Normal/forward/reversal/reverse operation, all four faults and fresh portable reload passed at the exact recorded commit. Its implementation is integrated into local main; the recorded physical verdict remains bound to the original revision. Intrinsic fault blocking, half-bridge overhead, arbitrary towers, detailed PWM, individual cells, switching stress/harmonics, thermal behavior and PSCAD 5.x are not certified.",
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\o14ohl-matrix-integrity.json",
+          "sha256": "1b1d6ba310b0a9854272b3e0973bcdbddc6cb1a13df358266129e2396996b47a"
+        },
+        {
+          "path": "D:\\PA\\o14ohl-inputs\\request-640.json",
+          "sha256": "c4db7a860dbe86a10fada3bfbda1ee089535c8286a8b6aa2fb02ad2ccdee55ad"
+        }
+      ],
+      "implementation_source_branch": "codex/mmc-overhead-avm"
+    },
+    {
+      "scope": "native_mmc_full_bridge_overhead_500kv_q100",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "request": {
+        "active_power_mw": 750.0,
+        "converter": "full_bridge",
+        "dc_link": {
+          "kind": "overhead_line",
+          "length_km": 200.0
+        },
+        "dc_voltage_kv": 500.0,
+        "engineering_overrides": {},
+        "frequency_hz": 60.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 1.0,
+        "reactive_power_mvar": 100.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 180.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 180.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "evidence": {
+        "report_path": "D:\\PA\\h14i\\suite-20261014-131029-e4d46cf3\\report.json",
+        "sha256": "020b3b895b9b49cba0c504c81bbfaff78a25c917f1281af7483430b4bb12c7a3",
+        "commit": "743203006a60333c02dfdd13216cd13756f68f84"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/request",
+          "equals": {
+            "active_power_mw": 750.0,
+            "converter": "full_bridge",
+            "dc_link": {
+              "kind": "overhead_line",
+              "length_km": 200.0
+            },
+            "dc_voltage_kv": 500.0,
+            "engineering_overrides": {},
+            "frequency_hz": 60.0,
+            "model_fidelity": "average_value",
+            "power_reversal_time_s": 1.0,
+            "reactive_power_mvar": 100.0,
+            "schema_version": 1,
+            "station_p": {
+              "ac_voltage_kv": 180.0,
+              "short_circuit_ratio": 5.0,
+              "x_over_r": 10.0
+            },
+            "station_vdc": {
+              "ac_voltage_kv": 180.0,
+              "short_circuit_ratio": 5.0,
+              "x_over_r": 10.0
+            },
+            "topology": "two_terminal_symmetrical_monopole"
+          }
+        },
+        {
+          "pointer": "/failed_checks",
+          "equals": []
+        },
+        {
+          "pointer": "/checks/independent_reload",
+          "equals": true
+        },
+        {
+          "pointer": "/intrinsic_dc_fault_blocking",
+          "equals": false
+        }
+      ],
+      "accepted_project": "D:\\PA\\h14i\\suite-20261014-131029-e4d46cf3\\reload\\attempt-20261014-133304-a4d8eb38\\model\\AVM_411b845510c9_avm_0.pscx",
+      "accepted_library": "D:\\PA\\h14i\\suite-20261014-131029-e4d46cf3\\reload\\attempt-20261014-133304-a4d8eb38\\model\\cigre_mmc_avm_v1.pslx",
+      "intrinsic_dc_fault_blocking": false,
+      "note": "Full-bridge 200 km overhead AVM with audited installed flat-tower geometry, fresh frequency-dependent phase constants, four passive series RC pole-to-ground filters, cold-start physical precharge and external AC/DC fault isolation. Normal/forward/reversal/reverse operation, all four faults and fresh portable reload passed at the exact recorded commit. Its implementation is integrated into local main; the recorded physical verdict remains bound to the original revision. Intrinsic fault blocking, half-bridge overhead, arbitrary towers, detailed PWM, individual cells, switching stress/harmonics, thermal behavior and PSCAD 5.x are not certified.",
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\o14ohl-matrix-integrity.json",
+          "sha256": "1b1d6ba310b0a9854272b3e0973bcdbddc6cb1a13df358266129e2396996b47a"
+        },
+        {
+          "path": "D:\\PA\\o14ohl-inputs\\request-500.json",
+          "sha256": "8082507dff3d6124971fd3fdace9d6c44bd2962498c2ed02121d76ed19566c94"
+        }
+      ],
+      "implementation_source_branch": "codex/mmc-overhead-avm"
+    },
+    {
+      "scope": "native_mmc_full_bridge_overhead_800kv_50hz",
+      "implementation_status": "MERGED",
+      "licensed_status": "PASS",
+      "pscad_version": "4.6.2",
+      "request": {
+        "active_power_mw": 1200.0,
+        "converter": "full_bridge",
+        "dc_link": {
+          "kind": "overhead_line",
+          "length_km": 200.0
+        },
+        "dc_voltage_kv": 800.0,
+        "engineering_overrides": {},
+        "frequency_hz": 50.0,
+        "model_fidelity": "average_value",
+        "power_reversal_time_s": 1.0,
+        "reactive_power_mvar": -120.0,
+        "schema_version": 1,
+        "station_p": {
+          "ac_voltage_kv": 320.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "station_vdc": {
+          "ac_voltage_kv": 320.0,
+          "short_circuit_ratio": 5.0,
+          "x_over_r": 10.0
+        },
+        "topology": "two_terminal_symmetrical_monopole"
+      },
+      "evidence": {
+        "report_path": "D:\\PA\\h14j\\suite-20261014-194627-3562fe19\\report.json",
+        "sha256": "bbf6726f6771676ec96e875225c27cd7847189c5e0d709479bf1cb9e80ec5b3e",
+        "commit": "743203006a60333c02dfdd13216cd13756f68f84"
+      },
+      "evidence_checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/model_accepted",
+          "equals": true
+        },
+        {
+          "pointer": "/scope",
+          "equals": "native_avm_full_physical_suite"
+        },
+        {
+          "pointer": "/request",
+          "equals": {
+            "active_power_mw": 1200.0,
+            "converter": "full_bridge",
+            "dc_link": {
+              "kind": "overhead_line",
+              "length_km": 200.0
+            },
+            "dc_voltage_kv": 800.0,
+            "engineering_overrides": {},
+            "frequency_hz": 50.0,
+            "model_fidelity": "average_value",
+            "power_reversal_time_s": 1.0,
+            "reactive_power_mvar": -120.0,
+            "schema_version": 1,
+            "station_p": {
+              "ac_voltage_kv": 320.0,
+              "short_circuit_ratio": 5.0,
+              "x_over_r": 10.0
+            },
+            "station_vdc": {
+              "ac_voltage_kv": 320.0,
+              "short_circuit_ratio": 5.0,
+              "x_over_r": 10.0
+            },
+            "topology": "two_terminal_symmetrical_monopole"
+          }
+        },
+        {
+          "pointer": "/failed_checks",
+          "equals": []
+        },
+        {
+          "pointer": "/checks/independent_reload",
+          "equals": true
+        },
+        {
+          "pointer": "/intrinsic_dc_fault_blocking",
+          "equals": false
+        }
+      ],
+      "accepted_project": "D:\\PA\\h14j\\suite-20261014-194627-3562fe19\\reload\\attempt-20261014-200417-995d9ffc\\model\\AVM_56adab039172_avm_0.pscx",
+      "accepted_library": "D:\\PA\\h14j\\suite-20261014-194627-3562fe19\\reload\\attempt-20261014-200417-995d9ffc\\model\\cigre_mmc_avm_v1.pslx",
+      "intrinsic_dc_fault_blocking": false,
+      "note": "Full-bridge 200 km overhead AVM with audited installed flat-tower geometry, fresh frequency-dependent phase constants, four passive series RC pole-to-ground filters, cold-start physical precharge and external AC/DC fault isolation. Normal/forward/reversal/reverse operation, all four faults and fresh portable reload passed at the exact recorded commit. Its implementation is integrated into local main; the recorded physical verdict remains bound to the original revision. Intrinsic fault blocking, half-bridge overhead, arbitrary towers, detailed PWM, individual cells, switching stress/harmonics, thermal behavior and PSCAD 5.x are not certified.",
+      "linked_evidence": [
+        {
+          "path": "D:\\PA\\o14ohl-matrix-integrity.json",
+          "sha256": "1b1d6ba310b0a9854272b3e0973bcdbddc6cb1a13df358266129e2396996b47a"
+        },
+        {
+          "path": "D:\\PA\\o14ohl-inputs\\request-800.json",
+          "sha256": "4869bbbaf86b5418f87e90c4ce9d621e1a567aed41efbc474811dd9b8ec6ebdb"
+        }
+      ],
+      "implementation_source_branch": "codex/mmc-overhead-avm"
+    }
+  ],
+  "program_baseline_note": "docs/acceptance/lcc-mmc-program-baseline.json is the frozen earlier program baseline. Later reports are indexed here without promoting that baseline or WP6.",
+  "inventory_context": {
+    "main_head_at_review": "2d9012f3b031a425081e32139f232e303a56095d",
+    "merged_mmc_tested_commit": "5613ff7df46e671a9732384c445a99cf500c4559",
+    "completion_branch": "codex/complete-acceptance",
+    "completion_evidence_snapshot_commit": "2a9ed5b81bc48bd65cc62e2780a5f9ab17627603",
+    "summary_path": "docs/acceptance/current-status-20260926.md",
+    "note": "The completion implementation through 76a0442 is included in this integrated revision. All physical reports retain their original tested revisions and scopes; the historical baseline is unchanged. Integration and offline checks do not create new physical acceptance.",
+    "integrated_completion_commit": "76a0442",
+    "integration_code_commit": "468dfc75edb417a43ac56c6819613e1cf3a1f32e",
+    "preserved_status_documentation_commit": "671cdf718fdd6571a040da0c12826edfa4409233"
+  },
+  "task_scope": {
+    "pscad_5x": "excluded_by_user",
+    "branch": "main",
+    "merged": true,
+    "release_complete": false
+  },
+  "latest_implementation_integration": {
+    "runtime_commit": "301c5c9fbb34ddfbe84322528ab77137415d3fe9",
+    "main_before": "a8fce2dd0ec2a4060e4234f5fa721199ab69d0cc",
+    "summary_path": "docs/acceptance/current-status-20261015.md",
+    "verification_path": "docs/acceptance/main-integration-20261015.json",
+    "source_branch_tips": {
+      "codex/mmc-detailed-pwm": "ae4543eef41559ec520681e85a7f6864a9a87687",
+      "codex/mmc-overhead-avm": "31c222bf808d35365592d081480ecfe29a681d9b"
+    },
+    "licensed_acceptance_run": false,
+    "remote_push": false,
+    "implementation_statuses_reconciled": [
+      "legacy_core_462",
+      "parametric_mmc",
+      "generic_blueprint_builder",
+      "native_mmc_full_bridge_640kv",
+      "native_mmc_full_bridge_500kv_q100",
+      "native_mmc_full_bridge_800kv_50hz",
+      "parametric_mmc_detailed_pwm",
+      "native_full_bridge_average_arm_462",
+      "corpus_moxing_462_v2_subset",
+      "native_mmc_full_bridge_overhead_640kv",
+      "native_mmc_full_bridge_overhead_500kv_q100",
+      "native_mmc_full_bridge_overhead_800kv_50hz"
+    ],
+    "note": "Implementation histories are integrated locally. Evidence commits, original report hashes, requests, physical checks and licensed verdicts are unchanged; no new-main physical acceptance is inferred."
+  }
+}

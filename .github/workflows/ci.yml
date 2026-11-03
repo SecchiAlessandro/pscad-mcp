@@ -1,0 +1,60 @@
+name: Windows CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  contract:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install development dependencies
+        run: python -m pip install ".[dev,windows]"
+      - name: Verify Windows runtime dependencies
+        run: python -c "import mhi.pscad; import mhi.psout"
+      - name: Run contract suite
+        run: python -m pytest -q
+      - name: Verify built package
+        shell: pwsh
+        run: .\scripts\verify_package.ps1
+      - name: Check Python correctness
+        run: python -m ruff check --select E9,F63,F7,F82 pscad_mcp tests
+      - name: Reject tracked generated artifacts
+        shell: pwsh
+        run: |
+          $patterns = @(
+            '*.pyc',
+            '*__pycache__*',
+            '*.pytest_cache*',
+            '*.ruff_cache*',
+            '*.mypy_cache*',
+            '.worktrees/*',
+            'docs/raw/*',
+            'docs/md/*'
+          )
+          $trackedArtifacts = @(
+            foreach ($pattern in $patterns) {
+              git ls-files -- $pattern
+            }
+          ) | Where-Object { $_ }
+          if ($trackedArtifacts.Count -gt 0) {
+            throw "Generated artifacts are tracked:`n$($trackedArtifacts -join "`n")"
+          }
+      - name: Compile package and tests
+        run: python -m compileall -q pscad_mcp tests
+      - name: Verify dependencies
+        run: python -m pip check
+      - name: Verify exact MCP tool inventory
+        run: >-
+          python -c "from pscad_mcp.main import create_server; from pscad_mcp.tools.catalog import FULL_TOOL_NAMES; registered={tool.name for tool in create_server()._tool_manager.list_tools()}; print(len(registered), len(FULL_TOOL_NAMES)); raise SystemExit(0 if registered == FULL_TOOL_NAMES else 1)"

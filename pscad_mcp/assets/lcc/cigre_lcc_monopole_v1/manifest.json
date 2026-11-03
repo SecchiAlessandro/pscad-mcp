@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "cigre_lcc_monopole_v1",
+  "pscad_version": "4.6.2",
+  "companion_library": "library/cigre_lcc_v1.pslx",
+  "hashes": {
+    "PROVENANCE.md": "95272efe020f74357b13134844825f3a29d74f26ad25f7a645714c62bf48afb9",
+    "acceptance.json": "e06b0f7b8434b2b3a3e170003bc2bdaf1811594c2abe80115fb83d5cc8f963ef",
+    "blueprint.json": "d0f17d250e94001fe9fe991d4e9d8ff805cd5aa658c8fd6f8f4712a61be514a4",
+    "catalog-pscad-4.6.2.json": "b2e4aec21e6332c26c42380f4fad2aa7fb0ecf46f40214b12f619331f98314ca",
+    "dynamic.json": "890d0680e034b6cee7e79c30a0ba894c66dd487480be135d87a5e645bdbcc3f6",
+    "golden.json": "b84b546c4609cb8369d684f16f49d84593f893466c23b8b2234e0469167ccdcd",
+    "library/cigre_lcc_v1.pslx": "1b685a99200898dd733b72e44c04d12af96650dffa64ef1dae04f64434491c3c",
+    "master-bindings-pscad-4.6.2.json": "20d7801711cb164197163492ea84a12bb90db4464f553f8e175f49b3c8b0cc06",
+    "smoke.json": "df564ce3258a479c7337d607b649d6281de9e00242c195eefda373da5ad5472c"
+  }
+}
